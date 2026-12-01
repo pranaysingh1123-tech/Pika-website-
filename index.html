@@ -41,66 +41,42 @@ header,main,footer{position:relative;z-index:1}
 @media(max-width:580px){.plan-category-switch{gap:9px;padding:6px;margin-bottom:22px}.plan-category-tab{min-height:100px;padding:14px 8px}.category-caption{font-size:9px;letter-spacing:.12em}}
 @media(prefers-reduced-motion:reduce){.plan-category-tab,.plan-category-tab:before,.category-panel{animation:none;transition:none}}
 
-/* Mobile navigation drawer: closed until hamburger is tapped */
+/* FIX: mobile menu is a true viewport drawer; header's relative rule must not override it */
 @media(max-width:580px){
-  header .wrap{position:relative}
-  header nav{position:relative}
-  .links{
-    display:flex;
-    position:fixed;
-    top:72px;
-    right:0;
-    left:auto;
-    width:min(84vw,340px);
-    height:calc(100dvh - 72px);
-    overflow-y:auto;
-    padding:24px 20px 34px;
-    flex-direction:column;
-    align-items:stretch;
-    justify-content:flex-start;
-    gap:8px;
-    background:linear-gradient(155deg,#1b121b 0%,#100f17 58%,#1b1019 100%);
-    border-left:1px solid #ff345266;
-    box-shadow:-18px 0 48px #000b;
+  header .links{
+    display:flex!important;
+    position:fixed!important;
+    top:72px!important;
+    right:0!important;
+    left:auto!important;
+    width:min(84vw,340px)!important;
+    height:calc(100dvh - 72px)!important;
+    max-height:calc(100dvh - 72px)!important;
+    overflow-y:auto!important;
+    padding:24px 20px 34px!important;
+    flex-direction:column!important;
+    align-items:stretch!important;
+    justify-content:flex-start!important;
+    gap:8px!important;
+    background:linear-gradient(155deg,#1b121b 0%,#100f17 58%,#1b1019 100%)!important;
+    border-left:1px solid #ff345266!important;
+    box-shadow:-18px 0 48px #000b!important;
     transform:translateX(105%);
-    opacity:0;
-    visibility:hidden;
-    pointer-events:none;
+    opacity:0;visibility:hidden;pointer-events:none;
     transition:transform .26s ease,opacity .26s ease,visibility .26s ease;
-    z-index:30;
+    z-index:100!important;
   }
-  .links.show{
-    display:flex;
-    transform:translateX(0);
-    opacity:1;
-    visibility:visible;
-    pointer-events:auto;
-  }
-  .links a{
-    min-height:48px;
-    padding:10px 12px;
-    border-radius:10px;
-    border:1px solid transparent;
-    font-size:15px;
-  }
-  .links a:hover,.links a:focus-visible{
-    background:#ff34521c;
-    border-color:#ff345244;
-  }
-  .links a:after{display:none}
-  .links a.btn{
-    display:flex;
-    justify-content:center;
-    align-items:center;
-    margin-top:5px;
-    border:1px solid #ff345277;
-  }
-  .menu{position:relative;z-index:31}
+  header .links.show{transform:translateX(0);opacity:1;visibility:visible;pointer-events:auto}
+  header .links a{display:flex;min-height:48px;padding:10px 12px;border-radius:10px;font-size:15px}
+  header .links a:after{display:none}
+  header .links a:hover,header .links a:focus-visible{background:#ff34521c}
+  header .links a.btn{justify-content:center;margin-top:5px}
+  header .menu{position:relative;z-index:101}
 }
-@media(prefers-reduced-motion:reduce){@media(max-width:580px){.links{transition:none}}}
+@media(prefers-reduced-motion:reduce){@media(max-width:580px){header .links{transition:none}}}
 </style></head>
 <body>
-<header><div class="wrap"><nav><a class="brand" href="#home">✦ PIKA <b>HOSTING</b></a><div class="links" id="links"><a href="#home">Home</a><a href="#features">Features</a><a href="#plans">Plans</a><a href="#faq">FAQ</a><a href="https://discord.gg/QDapUdtVH" target="_blank" rel="noopener">Discord ↗</a><a href="https://billing.pikahost.online/login">Login</a><a class="btn" href="https://billing.pikahost.online/register">Register</a></div><a class="btn" href="https://discord.gg/QDapUdtVH" target="_blank" rel="noopener">Join Discord ↗</a><button class="menu" id="menu" aria-label="Open menu">☰</button></nav></div></header>
+<header><div class="wrap"><nav><a class="brand" href="#home">✦ PIKA <b>HOSTING</b></a><div class="links" id="links"><a href="#home">Home</a><a href="#features">Features</a><a href="#plans">Plans</a><a href="#faq">FAQ</a><a href="https://discord.gg/QDapUdtVH" target="_blank" rel="noopener">Discord ↗</a><a href="/login.html">Login</a><a class="btn" href="/register.html">Register</a></div><a class="btn" href="https://discord.gg/QDapUdtVH" target="_blank" rel="noopener">Join Discord ↗</a><button class="menu" id="menu" aria-label="Open menu">☰</button></nav></div></header>
 <main>
 <section class="hero" id="home"><div class="wrap hero-grid"><div><div class="eyebrow">● BUILT FOR YOUR NEXT ADVENTURE</div><h1>Your world.<br>Your rules.<br><span>Our power.</span></h1><p>Launch your Minecraft server with smooth performance, dependable infrastructure and support from people who love gaming as much as you do.</p><div class="actions"><a class="btn" href="#plans">Explore Plans →</a><a class="btn ghost" href="https://discord.gg/QDapUdtVH" target="_blank" rel="noopener">Talk to our team</a></div><div class="stats"><div><strong>24/7</strong><small>Community support</small></div><div><strong>Easy</strong><small>Server management</small></div><div><strong>MC</strong><small>Minecraft focused</small></div></div></div><div class="preview"><div class="preview-head"><span>PIKA NETWORK</span><span class="online">● READY FOR ADVENTURE</span></div><div class="cube">⬡</div><div class="tiles"><div class="tile"><small>PERFORMANCE</small><b>High-speed</b></div><div class="tile"><small>SETUP</small><b>Simple & easy</b></div><div class="tile"><small>GAME</small><b>Minecraft</b></div><div class="tile"><small>SUPPORT</small><b>Community</b></div></div></div></div></section>
 <section id="features"><div class="wrap"><div class="heading"><div class="kicker">WHY PIKA HOSTING</div><h2>Everything you need to play more</h2><p>Less time worrying about your server. More time building, exploring and playing with friends.</p></div><div class="features">
@@ -121,5 +97,5 @@ header,main,footer{position:relative;z-index:1}
 <section id="faq"><div class="wrap"><div class="heading"><div class="kicker">QUICK ANSWERS</div><h2>Frequently asked questions</h2></div><div class="faq"><article><h3>What can I host with PIKA?</h3><p>PIKA Hosting focuses on Minecraft server hosting. Contact us to confirm currently available editions and configurations.</p></article><article><h3>What is included in each plan?</h3><p>Each plan lists its RAM, storage allocation, AMD EPYC 9V74 processor and DDoS mitigation details above. DDoS coverage is subject to upstream provider limits.</p></article><article><h3>Can you help me choose a plan?</h3><p>Yes. Tell us how many players you expect and what kind of server you want, and our team can help you find a suitable option.</p></article></div></div></section>
 
 </main><footer><div class="wrap foot"><div><strong>PIKA HOSTING</strong><br>© <span id="year"></span> PIKA Hosting. All rights reserved.</div><div class="footlinks"><a href="#home">Home</a><a href="#plans">Plans</a><a href="https://discord.gg/QDapUdtVH" target="_blank" rel="noopener">Discord</a></div></div></footer>
-<script>const menu=document.getElementById('menu'),links=document.getElementById('links');function closeMobileMenu(){links.classList.remove('show');menu.setAttribute('aria-expanded','false')}menu.setAttribute('aria-expanded','false');menu.addEventListener('click',()=>{const opened=links.classList.toggle('show');menu.setAttribute('aria-expanded',String(opened))});links.querySelectorAll('a').forEach(a=>{a.addEventListener('click',event=>{closeMobileMenu();const href=a.getAttribute('href');if(href&&href.startsWith('#')){const target=document.querySelector(href);if(target){event.preventDefault();target.scrollIntoView({behavior:'smooth',block:'start'});history.replaceState(null,'',href);}}});});document.addEventListener('keydown',event=>{if(event.key==='Escape')closeMobileMenu()});document.getElementById('year').textContent=new Date().getFullYear();document.querySelectorAll('.plan').forEach(plan=>plan.addEventListener('click',event=>{if(event.target.closest('a'))return;plan.classList.toggle('selected')}));const categoryTabs=[{tab:document.getElementById('spark-tab'),panel:document.getElementById('spark-panel')},{tab:document.getElementById('thunder-tab'),panel:document.getElementById('thunder-panel')}];categoryTabs.forEach(({tab,panel})=>tab.addEventListener('click',()=>{categoryTabs.forEach(item=>{const active=item.tab===tab;item.tab.classList.toggle('active',active);item.tab.setAttribute('aria-selected',String(active));item.panel.hidden=!active;item.panel.classList.toggle('active',active);});}));</script>
+<script>const menu=document.getElementById('menu'),links=document.getElementById('links');function closeMobileMenu(){links.classList.remove('show');menu.setAttribute('aria-expanded','false')}menu.setAttribute('aria-expanded','false');menu.addEventListener('click',()=>{const opened=links.classList.toggle('show');menu.setAttribute('aria-expanded',String(opened))});links.querySelectorAll('a').forEach(a=>{a.addEventListener('click',event=>{closeMobileMenu();const href=a.getAttribute('href');if(href&&href.startsWith('#')){const target=document.querySelector(href);if(target){event.preventDefault();target.scrollIntoView({behavior:'smooth',block:'start'});history.replaceState(null,'',href);}}});});document.addEventListener('keydown',event=>{if(event.key==='Escape')closeMobileMenu()});document.addEventListener('click',event=>{if(links.classList.contains('show')&&!links.contains(event.target)&&!menu.contains(event.target))closeMobileMenu()});window.addEventListener('resize',()=>{if(window.innerWidth>580)closeMobileMenu()});document.getElementById('year').textContent=new Date().getFullYear();document.querySelectorAll('.plan').forEach(plan=>plan.addEventListener('click',event=>{if(event.target.closest('a'))return;plan.classList.toggle('selected')}));const categoryTabs=[{tab:document.getElementById('spark-tab'),panel:document.getElementById('spark-panel')},{tab:document.getElementById('thunder-tab'),panel:document.getElementById('thunder-panel')}];categoryTabs.forEach(({tab,panel})=>tab.addEventListener('click',()=>{categoryTabs.forEach(item=>{const active=item.tab===tab;item.tab.classList.toggle('active',active);item.tab.setAttribute('aria-selected',String(active));item.panel.hidden=!active;item.panel.classList.toggle('active',active);});}));</script>
 </body></html>
