@@ -40,6 +40,64 @@ header,main,footer{position:relative;z-index:1}
 @keyframes categoryReveal{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
 @media(max-width:580px){.plan-category-switch{gap:9px;padding:6px;margin-bottom:22px}.plan-category-tab{min-height:100px;padding:14px 8px}.category-caption{font-size:9px;letter-spacing:.12em}}
 @media(prefers-reduced-motion:reduce){.plan-category-tab,.plan-category-tab:before,.category-panel{animation:none;transition:none}}
+
+/* Mobile navigation drawer: closed until hamburger is tapped */
+@media(max-width:580px){
+  header .wrap{position:relative}
+  header nav{position:relative}
+  .links{
+    display:flex;
+    position:fixed;
+    top:72px;
+    right:0;
+    left:auto;
+    width:min(84vw,340px);
+    height:calc(100dvh - 72px);
+    overflow-y:auto;
+    padding:24px 20px 34px;
+    flex-direction:column;
+    align-items:stretch;
+    justify-content:flex-start;
+    gap:8px;
+    background:linear-gradient(155deg,#1b121b 0%,#100f17 58%,#1b1019 100%);
+    border-left:1px solid #ff345266;
+    box-shadow:-18px 0 48px #000b;
+    transform:translateX(105%);
+    opacity:0;
+    visibility:hidden;
+    pointer-events:none;
+    transition:transform .26s ease,opacity .26s ease,visibility .26s ease;
+    z-index:30;
+  }
+  .links.show{
+    display:flex;
+    transform:translateX(0);
+    opacity:1;
+    visibility:visible;
+    pointer-events:auto;
+  }
+  .links a{
+    min-height:48px;
+    padding:10px 12px;
+    border-radius:10px;
+    border:1px solid transparent;
+    font-size:15px;
+  }
+  .links a:hover,.links a:focus-visible{
+    background:#ff34521c;
+    border-color:#ff345244;
+  }
+  .links a:after{display:none}
+  .links a.btn{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin-top:5px;
+    border:1px solid #ff345277;
+  }
+  .menu{position:relative;z-index:31}
+}
+@media(prefers-reduced-motion:reduce){@media(max-width:580px){.links{transition:none}}}
 </style></head>
 <body>
 <header><div class="wrap"><nav><a class="brand" href="#home">✦ PIKA <b>HOSTING</b></a><div class="links" id="links"><a href="#home">Home</a><a href="#features">Features</a><a href="#plans">Plans</a><a href="#faq">FAQ</a><a href="https://discord.gg/QDapUdtVH" target="_blank" rel="noopener">Discord ↗</a><a href="https://billing.pikahost.online/login">Login</a><a class="btn" href="https://billing.pikahost.online/register">Register</a></div><a class="btn" href="https://discord.gg/QDapUdtVH" target="_blank" rel="noopener">Join Discord ↗</a><button class="menu" id="menu" aria-label="Open menu">☰</button></nav></div></header>
@@ -63,5 +121,5 @@ header,main,footer{position:relative;z-index:1}
 <section id="faq"><div class="wrap"><div class="heading"><div class="kicker">QUICK ANSWERS</div><h2>Frequently asked questions</h2></div><div class="faq"><article><h3>What can I host with PIKA?</h3><p>PIKA Hosting focuses on Minecraft server hosting. Contact us to confirm currently available editions and configurations.</p></article><article><h3>What is included in each plan?</h3><p>Each plan lists its RAM, storage allocation, AMD EPYC 9V74 processor and DDoS mitigation details above. DDoS coverage is subject to upstream provider limits.</p></article><article><h3>Can you help me choose a plan?</h3><p>Yes. Tell us how many players you expect and what kind of server you want, and our team can help you find a suitable option.</p></article></div></div></section>
 
 </main><footer><div class="wrap foot"><div><strong>PIKA HOSTING</strong><br>© <span id="year"></span> PIKA Hosting. All rights reserved.</div><div class="footlinks"><a href="#home">Home</a><a href="#plans">Plans</a><a href="https://discord.gg/QDapUdtVH" target="_blank" rel="noopener">Discord</a></div></div></footer>
-<script>const menu=document.getElementById('menu'),links=document.getElementById('links');menu.addEventListener('click',()=>links.classList.toggle('show'));links.querySelectorAll('a').forEach(a=>{a.addEventListener('click',event=>{links.classList.remove('show');const href=a.getAttribute('href');if(href&&href.startsWith('#')){const target=document.querySelector(href);if(target){event.preventDefault();target.scrollIntoView({behavior:'smooth',block:'start'});history.replaceState(null,'',href);}}});});document.getElementById('year').textContent=new Date().getFullYear();document.querySelectorAll('.plan').forEach(plan=>plan.addEventListener('click',event=>{if(event.target.closest('a'))return;plan.classList.toggle('selected')}));const categoryTabs=[{tab:document.getElementById('spark-tab'),panel:document.getElementById('spark-panel')},{tab:document.getElementById('thunder-tab'),panel:document.getElementById('thunder-panel')}];categoryTabs.forEach(({tab,panel})=>tab.addEventListener('click',()=>{categoryTabs.forEach(item=>{const active=item.tab===tab;item.tab.classList.toggle('active',active);item.tab.setAttribute('aria-selected',String(active));item.panel.hidden=!active;item.panel.classList.toggle('active',active);});}));</script>
+<script>const menu=document.getElementById('menu'),links=document.getElementById('links');function closeMobileMenu(){links.classList.remove('show');menu.setAttribute('aria-expanded','false')}menu.setAttribute('aria-expanded','false');menu.addEventListener('click',()=>{const opened=links.classList.toggle('show');menu.setAttribute('aria-expanded',String(opened))});links.querySelectorAll('a').forEach(a=>{a.addEventListener('click',event=>{closeMobileMenu();const href=a.getAttribute('href');if(href&&href.startsWith('#')){const target=document.querySelector(href);if(target){event.preventDefault();target.scrollIntoView({behavior:'smooth',block:'start'});history.replaceState(null,'',href);}}});});document.addEventListener('keydown',event=>{if(event.key==='Escape')closeMobileMenu()});document.getElementById('year').textContent=new Date().getFullYear();document.querySelectorAll('.plan').forEach(plan=>plan.addEventListener('click',event=>{if(event.target.closest('a'))return;plan.classList.toggle('selected')}));const categoryTabs=[{tab:document.getElementById('spark-tab'),panel:document.getElementById('spark-panel')},{tab:document.getElementById('thunder-tab'),panel:document.getElementById('thunder-panel')}];categoryTabs.forEach(({tab,panel})=>tab.addEventListener('click',()=>{categoryTabs.forEach(item=>{const active=item.tab===tab;item.tab.classList.toggle('active',active);item.tab.setAttribute('aria-selected',String(active));item.panel.hidden=!active;item.panel.classList.toggle('active',active);});}));</script>
 </body></html>
