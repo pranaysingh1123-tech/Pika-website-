@@ -29,10 +29,10 @@ jobs:
         run: |
           mkdir -p ~/.ssh
           chmod 700 ~/.ssh
-          ssh-keyscan -H 4.186.148.64 >> ~/.ssh/known_hosts
+          ssh-keyscan -H 20.207.123.4 >> ~/.ssh/known_hosts
           chmod 600 ~/.ssh/known_hosts
 
       - name: Deploy website file
         run: |
-          scp -o BatchMode=yes -o StrictHostKeyChecking=yes index.html root@4.186.148.64:/var/www/html/index.html
-          ssh -o BatchMode=yes -o StrictHostKeyChecking=yes root@4.186.148.64 'test -s /var/www/html/index.html && echo "VPS website file verified"'
+          scp -o BatchMode=yes -o StrictHostKeyChecking=yes index.html root@20.207.123.4:/var/www/html/index.html
+          ssh -o BatchMode=yes -o StrictHostKeyChecking=yes root@20.207.123.4 'test -s /var/www/html/index.html && echo "VPS website file verified"'
