@@ -1,4 +1,91 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#09090d"><title>Register | PIKA Hosting</title><style>
-*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;padding:22px;background:radial-gradient(ellipse at 80% 0%,#a50e3033,transparent 38%),#09090d;color:#f8f8fc;font:16px/1.5 Inter,system-ui,Arial,sans-serif}.card{width:min(100%,430px);padding:30px;border:1px solid #ffffff20;border-radius:22px;background:linear-gradient(145deg,#1b1922,#111118);box-shadow:0 25px 70px #0008}.brand{font-weight:950;letter-spacing:.08em}.brand b{color:#ff3452}h1{margin:28px 0 4px;font-size:32px}p{color:#a6a6b5;margin:0 0 22px}label{display:block;margin:14px 0 7px;font-size:13px;font-weight:700}input{width:100%;padding:14px;border:1px solid #ffffff28;border-radius:10px;background:#09090d;color:white;font:inherit}button{width:100%;margin-top:22px;padding:14px;border:0;border-radius:10px;background:linear-gradient(135deg,#ff536b,#c7193b);color:white;font:800 15px inherit;cursor:pointer}.notice{margin-top:17px;padding:12px;border:1px solid #ff345255;border-radius:10px;color:#ffb2bf;font-size:13px}.foot{margin-top:20px;text-align:center;font-size:13px;color:#a6a6b5}.foot a{color:#ff8192;text-decoration:none}
-</style></head><body><main class="card"><a class="brand" href="/">✦ PIKA <b>HOSTING</b></a><h1>Create account</h1><p>Join the PIKA Hosting community.</p><form id="registerForm"><label for="name">Username</label><input id="name" autocomplete="username" required placeholder="Your username"><label for="email">Email address</label><input id="email" type="email" autocomplete="email" required placeholder="you@example.com"><label for="password">Password</label><input id="password" type="password" autocomplete="new-password" minlength="8" required placeholder="At least 8 characters"><label for="confirm">Confirm password</label><input id="confirm" type="password" autocomplete="new-password" minlength="8" required placeholder="Repeat your password"><button type="submit">Create account</button></form><div class="notice">Account registration is not active yet. This page does not send or store your details.</div><div class="foot">Already registered? <a href="/login.html">Login</a></div><div class="foot"><a href="/">← Back to website</a></div></main><script>document.getElementById('registerForm').addEventListener('submit',e=>{e.preventDefault();const p=document.getElementById('password').value,c=document.getElementById('confirm').value;if(p!==c){alert('Passwords do not match.');return}alert('PIKA account registration backend is not connected yet. No details were sent or saved.');});</script></body></html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#09090d">
+<title>Register | PIKA Hosting</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;padding:22px;background:radial-gradient(ellipse at 80% 0%,#a50e3033,transparent 38%),#09090d;color:#f8f8fc;font:16px/1.5 Inter,system-ui,Arial,sans-serif}.card{width:min(100%,430px);padding:30px;border:1px solid #ffffff20;border-radius:22px;background:linear-gradient(145deg,#1b1922,#111118);box-shadow:0 25px 70px #0008}.brand{font-weight:950;letter-spacing:.08em}.brand b{color:#ff3452}h1{margin:28px 0 4px;font-size:32px}p{color:#a6a6b5;margin:0 0 22px}label{display:block;margin:14px 0 7px;font-size:13px;font-weight:700}input{width:100%;padding:14px;border:1px solid #ffffff28;border-radius:10px;background:#09090d;color:white;font:inherit}button{width:100%;margin-top:22px;padding:14px;border:0;border-radius:10px;background:linear-gradient(135deg,#ff536b,#c7193b);color:white;font:800 15px inherit;cursor:pointer}button:disabled{opacity:.65;cursor:wait}.notice{margin-top:17px;padding:12px;border:1px solid #ff345255;border-radius:10px;color:#ffb2bf;font-size:13px}.notice.error{border-color:#ff536b;color:#ff9eaa}.notice.success{border-color:#39c98a;color:#9af0c8}.foot{margin-top:20px;text-align:center;font-size:13px;color:#a6a6b5}.foot a{color:#ff8192;text-decoration:none}
+</style>
+</head>
+<body>
+<main class="card">
+<a class="brand" href="/">✦ PIKA <b>HOSTING</b></a>
+<h1>Create account</h1>
+<p>Join the PIKA Hosting community.</p>
+<form id="registerForm">
+<label for="name">Username</label>
+<input id="name" name="username" autocomplete="username" required minlength="3" maxlength="32" pattern="[a-zA-Z0-9_-]{3,32}" placeholder="Your username">
+<label for="firstName">First name</label>
+<input id="firstName" name="first_name" autocomplete="given-name" required maxlength="100" placeholder="Your first name">
+<label for="lastName">Last name</label>
+<input id="lastName" name="last_name" autocomplete="family-name" required maxlength="100" placeholder="Your last name">
+<label for="email">Email address</label>
+<input id="email" name="email" type="email" autocomplete="email" required maxlength="255" placeholder="you@example.com">
+<label for="password">Password</label>
+<input id="password" name="password" type="password" autocomplete="new-password" minlength="12" maxlength="72" required placeholder="At least 12 characters">
+<label for="confirm">Confirm password</label>
+<input id="confirm" type="password" autocomplete="new-password" minlength="12" maxlength="72" required placeholder="Repeat your password">
+<button id="submitButton" type="submit">Create account</button>
+</form>
+<div id="formMessage" class="notice" role="status" aria-live="polite">After registration, we’ll send an email verification link. Verify within 30 minutes to create your PIKA Hosting account.</div>
+<div class="foot">Already registered? <a href="/login.html">Login</a></div>
+<div class="foot"><a href="/">← Back to website</a></div>
+</main>
+<script>
+const form=document.getElementById('registerForm');
+const message=document.getElementById('formMessage');
+const button=document.getElementById('submitButton');
+form.addEventListener('submit',async event=>{
+  event.preventDefault();
+  const password=document.getElementById('password').value;
+  const confirm=document.getElementById('confirm').value;
+  if(password!==confirm){
+    message.className='notice error';
+    message.textContent='Passwords do not match.';
+    return;
+  }
+  if(new TextEncoder().encode(password).length<12||new TextEncoder().encode(password).length>72){
+    message.className='notice error';
+    message.textContent='Password must be 12–72 bytes.';
+    return;
+  }
+  button.disabled=true;
+  button.textContent='Creating account…';
+  message.className='notice';
+  message.textContent='Submitting your registration securely…';
+  const payload={
+    username:document.getElementById('name').value.trim(),
+    first_name:document.getElementById('firstName').value.trim(),
+    last_name:document.getElementById('lastName').value.trim(),
+    email:document.getElementById('email').value.trim(),
+    password
+  };
+  try{
+    const response=await fetch('/api/register.php',{
+      method:'POST',
+      headers:{'Content-Type':'application/json','Accept':'application/json'},
+      body:JSON.stringify(payload),
+      credentials:'same-origin'
+    });
+    const result=await response.json().catch(()=>({success:false,message:'Unexpected server response. Please try again later.'}));
+    if(response.ok&&result.success){
+      message.className='notice success';
+      message.textContent=result.message||'Registration received. Please check your email and verify within 30 minutes.';
+      form.reset();
+    }else{
+      message.className='notice error';
+      message.textContent=result.message||'Registration failed. Please check your details and try again.';
+    }
+  }catch(error){
+    message.className='notice error';
+    message.textContent='Could not contact the registration service. Please try again later.';
+  }finally{
+    button.disabled=false;
+    button.textContent='Create account';
+  }
+});
+</script>
+</body>
+</html>
