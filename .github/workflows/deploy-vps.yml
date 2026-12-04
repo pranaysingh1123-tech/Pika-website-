@@ -32,7 +32,7 @@ jobs:
           ssh-keyscan -H 20.207.123.4 >> ~/.ssh/known_hosts
           chmod 600 ~/.ssh/known_hosts
 
-      - name: Deploy website file
+      - name: Deploy website and registration page
         run: |
-          scp -o BatchMode=yes -o StrictHostKeyChecking=yes index.html root@20.207.123.4:/var/www/html/index.html
-          ssh -o BatchMode=yes -o StrictHostKeyChecking=yes root@20.207.123.4 'test -s /var/www/html/index.html && echo "VPS website file verified"'
+          scp -o BatchMode=yes -o StrictHostKeyChecking=yes index.html register.html root@20.207.123.4:/var/www/html/
+          ssh -o BatchMode=yes -o StrictHostKeyChecking=yes root@20.207.123.4 'test -s /var/www/html/index.html && test -s /var/www/html/register.html && echo "VPS website and registration page verified"'
