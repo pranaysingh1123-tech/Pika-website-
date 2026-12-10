@@ -28,7 +28,12 @@ jobs:
       - name: Update website on VPS
         run: |
           ssh -p 22 -o BatchMode=yes root@20.207.123.4 'set -eu
-            git -C /tmp/pika-website fetch origin pika-redesign
-            git -C /tmp/pika-website reset --hard origin/pika-redesign
+            if [ -d /tmp/pika-website/.git ]; then
+              git -C /tmp/pika-website fetch origin pika-redesign
+              git -C /tmp/pika-website reset --hard origin/pika-redesign
+            else
+              rm -rf /tmp/pika-website
+              git clone --branch pika-redesign --single-branch https://github.com/pranaysingh1123-tech/Pika-website-.git /tmp/pika-website
+            fi
             install -o www-data -g www-data -m 0644 /tmp/pika-website/index.html /var/www/html/index.html
           '
