@@ -80,5 +80,52 @@ header,main,footer{position:relative;z-index:1}
 <section id="faq"><div class="wrap"><div class="heading"><div class="kicker">QUICK ANSWERS</div><h2>Frequently asked questions</h2></div><div class="faq"><article><h3>What can I host with PIKA?</h3><p>PIKA Hosting focuses on Minecraft server hosting. Contact us to confirm currently available editions and configurations.</p></article><article><h3>What is included in each plan?</h3><p>Each plan lists its RAM, storage allocation, AMD EPYC 9V74 processor and DDoS mitigation details above. DDoS coverage is subject to upstream provider limits.</p></article><article><h3>Can you help me choose a plan?</h3><p>Yes. Tell us how many players you expect and what kind of server you want, and our team can help you find a suitable option.</p></article></div></div></section>
 
 </main><footer><div class="wrap foot"><div><strong>PIKA HOSTING</strong><br>© <span id="year"></span> PIKA Hosting. All rights reserved.</div><div class="footlinks"><a href="#home">Home</a><a href="#plans">Plans</a><a href="https://discord.gg/QK37PQg6JM" target="_blank" rel="noopener">Discord</a></div></div></footer>
-<script>const menu=document.getElementById('menu'),drawerBackdrop=document.getElementById('pikaMobileBackdrop'),drawerClose=document.getElementById('pikaDrawerClose'),storeToggle=document.getElementById('pikaStoreToggle'),storeSub=document.getElementById('pikaStoreSub');function closeMobileMenu(){drawerBackdrop.classList.remove('open');drawerBackdrop.setAttribute('aria-hidden','true');document.body.classList.remove('pika-drawer-open');menu.setAttribute('aria-expanded','false')}function openMobileMenu(){drawerBackdrop.classList.add('open');drawerBackdrop.setAttribute('aria-hidden','false');document.body.classList.add('pika-drawer-open');menu.setAttribute('aria-expanded','true')}menu.setAttribute('aria-expanded','false');menu.addEventListener('click',openMobileMenu);drawerClose.addEventListener('click',closeMobileMenu);drawerBackdrop.addEventListener('click',event=>{if(event.target===drawerBackdrop)closeMobileMenu()});storeToggle.addEventListener('click',()=>{const opened=storeSub.classList.toggle('open');storeToggle.setAttribute('aria-expanded',String(opened));document.getElementById('pikaStoreArrow').textContent=opened?'⌃':'⌄'});drawerBackdrop.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>closeMobileMenu()));document.addEventListener('keydown',event=>{if(event.key==='Escape')closeMobileMenu()});window.addEventListener('resize',()=>{if(window.innerWidth>580)closeMobileMenu()});document.getElementById('year').textContent=new Date().getFullYear();document.querySelectorAll('.plan').forEach(plan=>plan.addEventListener('click',event=>{if(event.target.closest('a'))return;plan.classList.toggle('selected')}));const categoryTabs=[{tab:document.getElementById('spark-tab'),panel:document.getElementById('spark-panel')},{tab:document.getElementById('thunder-tab'),panel:document.getElementById('thunder-panel')}];categoryTabs.forEach(({tab,panel})=>tab.addEventListener('click',()=>{categoryTabs.forEach(item=>{const active=item.tab===tab;item.tab.classList.toggle('active',active);item.tab.setAttribute('aria-selected',String(active));item.panel.hidden=!active;item.panel.classList.toggle('active',active);});}));</script>
+<script>const menu=document.getElementById('menu');
+const drawerBackdrop=document.getElementById('pikaMobileBackdrop');
+const drawerClose=document.getElementById('pikaDrawerClose');
+const storeToggle=document.getElementById('pikaStoreToggle');
+const storeSub=document.getElementById('pikaStoreSub');
+function closeMobileMenu(){
+  if(!drawerBackdrop||!menu)return;
+  drawerBackdrop.classList.remove('open');
+  drawerBackdrop.setAttribute('aria-hidden','true');
+  document.body.classList.remove('pika-drawer-open');
+  menu.setAttribute('aria-expanded','false');
+}
+function openMobileMenu(){
+  if(!drawerBackdrop||!menu)return;
+  drawerBackdrop.classList.add('open');
+  drawerBackdrop.setAttribute('aria-hidden','false');
+  document.body.classList.add('pika-drawer-open');
+  menu.setAttribute('aria-expanded','true');
+}
+if(menu&&drawerBackdrop){
+  menu.setAttribute('aria-expanded','false');
+  menu.addEventListener('click',event=>{
+    event.preventDefault();
+    event.stopPropagation();
+    openMobileMenu();
+  });
+  if(drawerClose)drawerClose.addEventListener('click',closeMobileMenu);
+  drawerBackdrop.addEventListener('click',event=>{
+    if(event.target===drawerBackdrop)closeMobileMenu();
+  });
+  if(storeToggle&&storeSub){
+    storeToggle.addEventListener('click',()=>{
+      const opened=storeSub.classList.toggle('open');
+      storeToggle.setAttribute('aria-expanded',String(opened));
+      const arrow=document.getElementById('pikaStoreArrow');
+      if(arrow)arrow.textContent=opened?'⌃':'⌄';
+    });
+  }
+  drawerBackdrop.querySelectorAll('a').forEach(link=>{
+    link.addEventListener('click',closeMobileMenu);
+  });
+  document.addEventListener('keydown',event=>{
+    if(event.key==='Escape')closeMobileMenu();
+  });
+  window.addEventListener('resize',()=>{
+    if(window.innerWidth>580)closeMobileMenu();
+  });
+}document.getElementById('year').textContent=new Date().getFullYear();document.querySelectorAll('.plan').forEach(plan=>plan.addEventListener('click',event=>{if(event.target.closest('a'))return;plan.classList.toggle('selected')}));const categoryTabs=[{tab:document.getElementById('spark-tab'),panel:document.getElementById('spark-panel')},{tab:document.getElementById('thunder-tab'),panel:document.getElementById('thunder-panel')}];categoryTabs.forEach(({tab,panel})=>tab.addEventListener('click',()=>{categoryTabs.forEach(item=>{const active=item.tab===tab;item.tab.classList.toggle('active',active);item.tab.setAttribute('aria-selected',String(active));item.panel.hidden=!active;item.panel.classList.toggle('active',active);});}));</script>
 </body></html>
