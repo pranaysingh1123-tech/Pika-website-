@@ -128,4 +128,5 @@ if(menu&&drawerBackdrop){
     if(window.innerWidth>580)closeMobileMenu();
   });
 }document.getElementById('year').textContent=new Date().getFullYear();document.querySelectorAll('.plan').forEach(plan=>plan.addEventListener('click',event=>{if(event.target.closest('a'))return;plan.classList.toggle('selected')}));const categoryTabs=[{tab:document.getElementById('spark-tab'),panel:document.getElementById('spark-panel')},{tab:document.getElementById('thunder-tab'),panel:document.getElementById('thunder-panel')}];categoryTabs.forEach(({tab,panel})=>tab.addEventListener('click',()=>{categoryTabs.forEach(item=>{const active=item.tab===tab;item.tab.classList.toggle('active',active);item.tab.setAttribute('aria-selected',String(active));item.panel.hidden=!active;item.panel.classList.toggle('active',active);});}));</script>
+<script src="/assets/pika-thunderbolt.js" defer></script>
 </body></html>
