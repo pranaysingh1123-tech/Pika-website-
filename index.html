@@ -72,12 +72,41 @@ body{min-height:100vh;background-color:#090711!important;isolation:isolate}
 #pikaVideoBackground{position:fixed!important;top:0;left:0;width:100vw;height:100vh;min-width:100%;min-height:100%;object-fit:cover;transform:translateZ(0);backface-visibility:hidden}
 #pikaVideoOverlay{position:fixed!important;top:0;left:0;width:100vw;height:100vh;min-height:100%;transform:translateZ(0)}
 main,section,footer{background-color:transparent}
+
+/* PIKA CARD MOTION: consistent hover/tap transitions across content cards */
+.hero-grid{grid-template-columns:1fr}
+.hero-grid>div:first-child{max-width:760px}
+.feature,.plan,.faq article,.cta-box{
+  transition:transform .28s ease,border-color .28s ease,box-shadow .28s ease,background .28s ease;
+  will-change:transform;
+}
+.feature:hover,.feature:focus-within,.faq article:hover,.faq article:focus-within{
+  transform:translateY(-6px);
+  border-color:#9b4dff88;
+  box-shadow:0 16px 42px #9b4dff20,0 8px 25px #0006;
+}
+.plan{transition:transform .28s ease,border-color .28s ease,box-shadow .28s ease,background .28s ease}
+.plan:hover,.plan:focus-within{
+  transform:translateY(-8px) scale(1.012);
+  border-color:#b14cffb8;
+  box-shadow:0 18px 48px #9b4dff2b,0 0 0 1px #9b4dff22;
+}
+.cta-box:hover{
+  transform:translateY(-4px);
+  border-color:#b14cff99;
+  box-shadow:0 18px 45px #9b4dff20;
+}
+.feature:active,.plan:active,.faq article:active,.cta-box:active{transform:translateY(-1px) scale(.99)}
+@media(prefers-reduced-motion:reduce){
+  .feature,.plan,.faq article,.cta-box{transition:none;will-change:auto}
+  .feature:hover,.feature:focus-within,.plan:hover,.plan:focus-within,.faq article:hover,.faq article:focus-within,.cta-box:hover,.feature:active,.plan:active,.faq article:active,.cta-box:active{transform:none}
+}
 </style></head>
 <body>
 <video id="pikaVideoBackground" autoplay muted loop playsinline preload="metadata" aria-hidden="true"><source src="/assets/pika-bg.mp4" type="video/mp4"></video><div id="pikaVideoOverlay" aria-hidden="true"></div>
 <header><div class="wrap"><nav><a class="brand" href="#home">✦ PIKA <b>HOSTING</b></a><div class="links" id="links"><a href="#home">Home</a><a href="#features">Features</a><a href="#plans">Plans</a><a href="#faq">FAQ</a><a href="https://discord.gg/QK37PQg6JM" target="_blank" rel="noopener">Discord ↗</a><a href="/login.html">Login</a><a class="btn" href="/register.html">Register</a></div><a class="btn" href="https://discord.gg/QK37PQg6JM" target="_blank" rel="noopener">Join Discord ↗</a><button class="menu" id="menu" aria-label="Open menu">☰</button></nav></div></header><div id="pikaMobileBackdrop" aria-hidden="true"><aside id="pikaMobileDrawer" aria-label="Mobile navigation"><div class="pika-drawer-head"><a class="pika-drawer-brand" href="#home">✦ PIKA <b>HOSTING</b></a><button class="pika-drawer-close" id="pikaDrawerClose" aria-label="Close menu">×</button></div><div class="pika-drawer-label">NAVIGATION</div><a class="pika-drawer-link" href="#home">Home</a><button class="pika-drawer-toggle" id="pikaStoreToggle" aria-expanded="false">Store <span id="pikaStoreArrow">⌄</span></button><div class="pika-drawer-sub" id="pikaStoreSub"><a href="#plans">Hosting Plans</a><a href="#features">Features</a></div><a class="pika-drawer-link" href="#features">Features</a><a class="pika-drawer-link" href="#plans">Plans</a><a class="pika-drawer-link" href="#faq">FAQ</a><div class="pika-drawer-separator"></div><div class="pika-drawer-label">COMMUNITY</div><a class="pika-drawer-link" href="https://discord.gg/QK37PQg6JM" target="_blank" rel="noopener">Discord ↗</a><div class="pika-drawer-label">ACCOUNT</div><a class="pika-drawer-link" href="/login.html">Login</a><a class="pika-drawer-link" href="/register.html">Register</a></aside></div>
 <main>
-<section class="hero" id="home"><div class="wrap hero-grid"><div><div class="eyebrow">● BUILT FOR YOUR NEXT ADVENTURE</div><h1>Your world.<br>Your rules.<br><span>Our power.</span></h1><p>Launch your Minecraft server with smooth performance, dependable infrastructure and support from people who love gaming as much as you do.</p><div class="actions"><a class="btn" href="#plans">Explore Plans →</a><a class="btn ghost" href="https://discord.gg/QK37PQg6JM" target="_blank" rel="noopener">Talk to our team</a></div><div class="stats"><div><strong>24/7</strong><small>Community support</small></div><div><strong>Easy</strong><small>Server management</small></div><div><strong>MC</strong><small>Minecraft focused</small></div></div></div><div class="preview"><div class="preview-head"><span>PIKA NETWORK</span><span class="online">● READY FOR ADVENTURE</span></div><div class="cube">⬡</div><div class="tiles"><div class="tile"><small>PERFORMANCE</small><b>High-speed</b></div><div class="tile"><small>SETUP</small><b>Simple & easy</b></div><div class="tile"><small>GAME</small><b>Minecraft</b></div><div class="tile"><small>SUPPORT</small><b>Community</b></div></div></div></div></section>
+<section class="hero" id="home"><div class="wrap hero-grid"><div><div class="eyebrow">● BUILT FOR YOUR NEXT ADVENTURE</div><h1>Your world.<br>Your rules.<br><span>Our power.</span></h1><p>Launch your Minecraft server with smooth performance, dependable infrastructure and support from people who love gaming as much as you do.</p><div class="actions"><a class="btn" href="#plans">Explore Plans →</a><a class="btn ghost" href="https://discord.gg/QK37PQg6JM" target="_blank" rel="noopener">Talk to our team</a></div><div class="stats"><div><strong>24/7</strong><small>Community support</small></div><div><strong>Easy</strong><small>Server management</small></div><div><strong>MC</strong><small>Minecraft focused</small></div></div></div></div></section>
 <section id="features"><div class="wrap"><div class="heading"><div class="kicker">WHY PIKA HOSTING</div><h2>Everything you need to play more</h2><p>Less time worrying about your server. More time building, exploring and playing with friends.</p></div><div class="features">
 <article class="feature"><div class="ico">⚡</div><h3>Performance focused</h3><p>Infrastructure designed to help your Minecraft world run smoothly.</p></article><article class="feature"><div class="ico">🛡️</div><h3>Reliable hosting</h3><p>A hosting experience built around stability and dependability.</p></article><article class="feature"><div class="ico">🎮</div><h3>Made for gamers</h3><p>Hosting shaped around the needs of Minecraft players.</p></article><article class="feature"><div class="ico">🚀</div><h3>Simple setup</h3><p>Get started without unnecessary complexity or confusing steps.</p></article><article class="feature"><div class="ico">💬</div><h3>Friendly support</h3><p>Reach our team and community through the PIKA Discord server.</p></article><article class="feature"><div class="ico">🌍</div><h3>Play together</h3><p>Create a place for your friends, community and next big adventure.</p></article>
 </div></div></section>
