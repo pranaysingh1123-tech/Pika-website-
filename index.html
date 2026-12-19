@@ -65,6 +65,13 @@ header,main,footer{position:relative;z-index:2}
 body::before,body::after{z-index:1}
 @media(max-width:700px){#pikaVideoBackground{opacity:1}#pikaVideoOverlay{background:rgba(9,7,17,.24)}}
 @media(prefers-reduced-motion:reduce){#pikaVideoBackground{display:none}}
+
+/* PIKA VIDEO SCROLL BACKGROUND FIX */
+html{min-height:100%;background:#090711!important}
+body{min-height:100vh;background-color:#090711!important;isolation:isolate}
+#pikaVideoBackground{position:fixed!important;top:0;left:0;width:100vw;height:100vh;min-width:100%;min-height:100%;object-fit:cover;transform:translateZ(0);backface-visibility:hidden}
+#pikaVideoOverlay{position:fixed!important;top:0;left:0;width:100vw;height:100vh;min-height:100%;transform:translateZ(0)}
+main,section,footer{background-color:transparent}
 </style></head>
 <body>
 <video id="pikaVideoBackground" autoplay muted loop playsinline preload="metadata" aria-hidden="true"><source src="/assets/pika-bg.mp4" type="video/mp4"></video><div id="pikaVideoOverlay" aria-hidden="true"></div>
