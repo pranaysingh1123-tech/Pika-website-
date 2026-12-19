@@ -101,6 +101,24 @@ main,section,footer{background-color:transparent}
   .feature,.plan,.faq article,.cta-box{transition:none;will-change:auto}
   .feature:hover,.feature:focus-within,.plan:hover,.plan:focus-within,.faq article:hover,.faq article:focus-within,.cta-box:hover,.feature:active,.plan:active,.faq article:active,.cta-box:active{transform:none}
 }
+
+/* PIKA CARD TRANSITIONS: consistent hover, focus and tap motion */
+.feature,.plan,.faq article,.tile,.cta-box{
+ transition:transform .32s cubic-bezier(.2,.75,.25,1),border-color .32s ease,box-shadow .32s ease,background-color .32s ease;
+}
+.feature:hover,.feature:focus-within,.faq article:hover,.tile:hover{
+ transform:translateY(-6px);border-color:#b14cff88;
+ box-shadow:0 16px 38px #9b4dff22,0 0 0 1px #9b4dff12;
+}
+.plan:hover,.plan:focus-within{transform:translateY(-8px) scale(1.015)}
+.cta-box:hover{transform:translateY(-4px);border-color:#b14cff99;box-shadow:0 18px 48px #9b4dff24}
+@media(hover:none){
+ .feature:active,.faq article:active,.tile:active,.cta-box:active{transform:scale(.985);border-color:#b14cff88}
+}
+@media(prefers-reduced-motion:reduce){
+ .feature,.plan,.faq article,.tile,.cta-box{transition:none}
+ .feature:hover,.feature:focus-within,.plan:hover,.plan:focus-within,.faq article:hover,.tile:hover,.cta-box:hover{transform:none}
+}
 </style></head>
 <body>
 <video id="pikaVideoBackground" autoplay muted loop playsinline preload="metadata" aria-hidden="true"><source src="/assets/pika-bg.mp4" type="video/mp4"></video><div id="pikaVideoOverlay" aria-hidden="true"></div>
