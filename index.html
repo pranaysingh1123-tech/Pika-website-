@@ -1,206 +1,224 @@
 <!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#090711">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700;800;900&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0b0714">
 <meta name="description" content="PIKA Hosting — Minecraft server hosting built for your next adventure.">
 <title>PIKA Hosting | Minecraft Server Hosting</title>
+<meta name="claude:search" content="PIKA Hosting is a Minecraft server hosting landing page with a dark purple theme and a live animated background. It shows feature cards, hosting plans in two categories (Spark and Thunder) with prices in rupees, an FAQ and a Discord call to action. Similar to a game server host or Minecraft hosting website.">
 <style>
-:root{--bg:#09090d;--panel:#14141c;--red:#9b4dff;--muted:#a6a6b5;--line:#ffffff16}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#4c1d952929,transparent 35%),var(--bg);color:#f8f8fc;font:16px/1.6 Inter,system-ui,Arial,sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(1140px,calc(100% - 38px));margin:auto}header{position:sticky;top:0;z-index:5;background:#09090ddd;backdrop-filter:blur(15px);border-bottom:1px solid var(--line)}nav{height:72px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:950;letter-spacing:.08em;font-size:20px}.brand b{color:var(--red)}.links{display:flex;align-items:center;gap:27px;color:#f0f0f5;font-size:14px;font-weight:700}.links a{display:inline-flex;align-items:center;min-height:42px;padding:0 3px;position:relative;transition:color .2s ease,text-shadow .2s ease}.links a:after{content:"";position:absolute;left:0;right:0;bottom:3px;height:2px;border-radius:2px;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform .22s ease}.links a:hover,.links a:focus-visible{color:#fff;text-shadow:0 0 14px #9b4dff77;outline:none}.links a:hover:after,.links a:focus-visible:after{transform:scaleX(1)}header{background:linear-gradient(110deg,#17121bfa 0%,#100f18fa 52%,#1b1019fa 100%);border-bottom:1px solid #9b4dff66;box-shadow:0 8px 30px #0009,0 1px 18px #9b4dff0d;position:sticky;top:0;z-index:20}header .wrap,header nav,header .links{position:relative;z-index:21}header .links a,header .brand,header .btn,header .menu{pointer-events:auto;cursor:pointer}.btn{display:inline-block;padding:12px 19px;border-radius:11px;background:linear-gradient(135deg,#b14cff,#6d28d9);font-weight:800;font-size:14px;box-shadow:0 9px 28px #9b4dff2c}.btn.ghost{background:transparent;border:1px solid #ffffff38;box-shadow:none}.menu{display:none;background:none;color:white;border:1px solid var(--line);border-radius:9px;padding:8px 12px;font-size:19px}.hero{padding:94px 0 78px}.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:55px;align-items:center}.eyebrow,.kicker{color:#d8b4fe;font-size:12px;font-weight:900;letter-spacing:.15em}.eyebrow{display:inline-block;border:1px solid #9b4dff55;background:#9b4dff12;border-radius:30px;padding:7px 12px}.hero h1{font-size:clamp(43px,6vw,70px);line-height:1.04;letter-spacing:-.055em;margin:20px 0}.hero h1 span{color:var(--red)}.hero p,.sub{color:var(--muted)}.hero p{font-size:17px;max-width:570px;margin-bottom:27px}.actions{display:flex;gap:12px;flex-wrap:wrap}.stats{display:flex;gap:30px;margin-top:38px}.stats strong{display:block;font-size:21px}.stats small{color:var(--muted);font-size:12px}.preview{padding:25px;border:1px solid var(--line);border-radius:23px;background:linear-gradient(145deg,#1b1922,#111118);box-shadow:0 25px 70px #0008}.preview-head{display:flex;justify-content:space-between;font-weight:800;font-size:13px}.online{color:#6ee5a2;font-size:11px}.cube{height:190px;display:grid;place-items:center;margin:20px 0;background:radial-gradient(circle,#9b4dff33,transparent 53%),#191821;border-radius:16px;font-size:80px;color:#c084fc}.tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px}.tile{padding:13px;background:#ffffff09;border:1px solid var(--line);border-radius:12px}.tile small{display:block;color:var(--muted);font-size:11px}.tile b{font-size:15px}section{padding:72px 0}.heading{text-align:center;max-width:650px;margin:0 auto 38px}.heading h2{font-size:clamp(30px,4vw,43px);line-height:1.15;letter-spacing:-.04em;margin:9px 0}.heading p{color:var(--muted);margin:0}.features,.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.feature,.plan,.faq article{padding:23px;border:1px solid var(--line);border-radius:17px;background:linear-gradient(145deg,#171720,#101016)}.ico{font-size:24px;margin-bottom:12px}.feature h3,.plan h3{margin:0 0 7px}.feature p{margin:0;color:var(--muted);font-size:14px}.plan{position:relative;padding:26px}.plan.popular{border-color:#9b4dff77;box-shadow:0 12px 40px #9b4dff14}.tag{position:absolute;right:15px;top:15px;color:#d8b4fe;background:#9b4dff1c;padding:4px 9px;border-radius:30px;font-size:10px;font-weight:900}.plan .desc{color:var(--muted);font-size:13px;margin:0 0 17px}.price{font-size:29px;font-weight:900}.price small{font-size:12px;color:var(--muted);font-weight:500}.plan ul{padding:15px 0;margin:15px 0 20px;list-style:none;border-top:1px solid var(--line)}.plan li{padding:7px 0;border-bottom:1px solid var(--line);font-size:13px;color:#ddd}.plan li:before{content:"✓";color:#69dfa0;margin-right:10px}.plan .btn{display:block;text-align:center}.note{text-align:center;color:var(--muted);font-size:12px;margin-top:20px}.cta{padding-top:0}.cta-box{text-align:center;padding:48px 25px;border:1px solid #9b4dff55;border-radius:22px;background:radial-gradient(ellipse at top,#9b4dff29,transparent 65%),#14121a}.cta-box h2{font-size:clamp(28px,4vw,42px);margin:8px 0}.cta-box p{color:var(--muted);max-width:550px;margin:0 auto 22px}.faq{max-width:800px;margin:auto;display:grid;gap:12px}.faq article{padding:19px 22px}.faq h3{margin:0 0 5px;font-size:15px}.faq p{margin:0;color:var(--muted);font-size:13px}footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-size:12px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.foot strong{color:white;letter-spacing:.1em}.footlinks{display:flex;gap:18px}
-/* PIKA-LIVE-LIGHTNING: background-only effect; existing site styles remain unchanged */
-body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.16;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 900' preserveAspectRatio='none'%3E%3Cg fill='none' stroke='%23ff3452' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M190 0 155 95 184 116 126 238 177 208 148 330 230 170 192 160 230 0'/%3E%3Cpath d='M760 0 720 115 754 133 700 250 749 224 728 330 805 160 770 151 805 0'/%3E%3Cpath d='M1260 0 1220 110 1254 130 1195 255 1247 224 1225 340 1300 160 1268 150 1300 0'/%3E%3C/g%3E%3C/svg%3E");background-size:100% 100%;background-position:center;animation:pikaLightningPulse 6.5s infinite steps(1,end);mix-blend-mode:screen}
-body::after{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(ellipse at 16% 35%,#7c3aed1c,transparent 35%),radial-gradient(ellipse at 82% 62%,#7c3aed1a,transparent 38%);animation:pikaRedGlow 9s ease-in-out infinite alternate}
+:root{--bg:#0b0714;--card:#150e24;--card2:#1c1230;--p:#8b5cf6;--p2:#a78bfa;--p3:#c4b5fd;--muted:#b6aad2;--line:#ffffff1a;--ring:#c4b5fd}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:#f6f2ff;font:16px/1.6 Inter,system-ui,Arial,sans-serif;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--ring);outline-offset:3px;border-radius:8px}
+.glow{position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(600px 400px at 85% -5%,#7c3aed40,transparent 70%),radial-gradient(500px 420px at 5% 45%,#6d28d92e,transparent 70%),radial-gradient(520px 380px at 90% 85%,#a855f726,transparent 70%);}
+#bgo{position:fixed;inset:0;z-index:0;pointer-events:none;background:linear-gradient(180deg,#0b071466,#0b0714bf)}#bg{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;display:block}
 header,main,footer{position:relative;z-index:1}
-@keyframes pikaLightningPulse{0%,8%,12%,54%,58%,100%{opacity:.10}9%,11%,55%,57%{opacity:.32}10%,56%{opacity:.48}}
-@keyframes pikaRedGlow{from{opacity:.42}to{opacity:1}}
-@media(prefers-reduced-motion:reduce){body::before,body::after{animation:none}}
-@media(max-width:800px){.hero-grid{grid-template-columns:1fr}.preview{max-width:530px;width:100%;margin:auto}.features,.plans{grid-template-columns:1fr 1fr}}@media(max-width:580px){.links{display:none;position:absolute;top:72px;left:0;right:0;background:#111118;padding:18px 22px;flex-direction:column;gap:13px}.links.show{display:flex}.menu{display:block}nav>.btn{display:none}.hero{padding:62px 0 52px}.hero p{font-size:15px}.stats{gap:18px}.stats strong{font-size:18px}section{padding:56px 0}.features,.plans{grid-template-columns:1fr}.foot{justify-content:center;text-align:center}.footlinks{width:100%;justify-content:center}}
-
-/* PIKA-PLAN-INTERACTION: hover and tap feedback for pricing cards only */
-.plan{cursor:pointer;transform:translateY(0) scale(1);transition:transform .28s ease,border-color .28s ease,box-shadow .28s ease,background .28s ease;transform-style:preserve-3d}
-.plan:hover,.plan:focus-within{transform:translateY(-8px) scale(1.015);border-color:#9b4dffb8;box-shadow:0 18px 48px #9b4dff2b,0 0 0 1px #9b4dff22;background:linear-gradient(145deg,#211720,#121018)}
-.plan:active{transform:translateY(-2px) scale(.985)}
-.plan.selected{transform:translateY(-6px);border-color:var(--red);box-shadow:0 0 0 1px #9b4dff55,0 16px 48px #9b4dff38,inset 0 0 28px #9b4dff0c}
-.plan .btn{transition:transform .22s ease,box-shadow .22s ease}
-.plan:hover .btn{transform:translateY(-2px);box-shadow:0 10px 30px #9b4dff44}
-@media(prefers-reduced-motion:reduce){.plan,.plan .btn{transition:none}.plan:hover,.plan:focus-within,.plan:active,.plan.selected,.plan:hover .btn{transform:none}}
-
-
-/* PIKA CATEGORY TABS: isolated styles for the two plan selectors */
-.plan-category-switch{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:760px;margin:0 auto 28px;padding:8px;border:1px solid #ffffff18;border-radius:20px;background:linear-gradient(135deg,#171720,#0e0e14);box-shadow:0 18px 50px #0007}
-.plan-category-tab{position:relative;isolation:isolate;overflow:hidden;min-height:116px;padding:19px 14px;border:1px solid #ffffff16;border-radius:14px;background:#ffffff05;color:#fff;text-align:center;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;transition:transform .28s ease,border-color .28s ease,background .28s ease,box-shadow .28s ease}
-.plan-category-tab:before{content:"";position:absolute;inset:-70% -20%;z-index:-1;background:linear-gradient(110deg,transparent 38%,#9b4dff1c 50%,transparent 62%);transform:translateX(-70%);transition:transform .65s ease}
-.plan-category-tab:hover:before,.plan-category-tab.active:before{transform:translateX(70%)}
-.plan-category-tab:hover{transform:translateY(-3px);border-color:#9b4dff77}
-.plan-category-tab.active{border-color:#9b4dffb8;background:linear-gradient(135deg,#9b4dff25,#9b4dff08);box-shadow:0 10px 34px #9b4dff22,inset 0 0 25px #9b4dff0b}
-.category-icon{font-size:22px;line-height:1.2;color:#c084fc;text-shadow:0 0 18px #9b4dff77}
-.category-name{font-size:clamp(17px,2.5vw,23px);font-weight:950;letter-spacing:.08em}
-.category-caption{font-size:10px;letter-spacing:.2em;font-weight:800;color:#a6a6b5}
-.category-panel{animation:categoryReveal .38s ease both}
-.category-panel[hidden]{display:none}
-@keyframes categoryReveal{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
-@media(max-width:580px){.plan-category-switch{gap:9px;padding:6px;margin-bottom:22px}.plan-category-tab{min-height:100px;padding:14px 8px}.category-caption{font-size:9px;letter-spacing:.12em}}
-@media(prefers-reduced-motion:reduce){.plan-category-tab,.plan-category-tab:before,.category-panel{animation:none;transition:none}}
-
-/* Independent mobile drawer */
-@media(max-width:580px){header .links,header .links.show{display:none!important}header .menu{display:block;position:relative;z-index:1002}header nav>.btn{display:none}}
-#pikaMobileBackdrop{position:fixed;inset:0;z-index:1000;background:#000b;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .22s ease,visibility .22s ease}
+.wrap{width:min(1160px,calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;z-index:20;background:#0b0714d9;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid #8b5cf633}
+nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{font-weight:900;letter-spacing:.08em;font-size:20px;display:flex;align-items:center;gap:9px}
+.brand b{color:var(--p2)}.i{width:1em;height:1em;flex:none}.brand .i{width:22px;height:22px;color:var(--p2)}
+.links{display:flex;align-items:center;gap:6px;font-size:14px;font-weight:600}
+.links a:not(.btn){display:inline-flex;align-items:center;min-height:44px;padding:0 12px;border-radius:10px;color:#e9e2fb;transition:background .2s,color .2s}
+.links a:not(.btn):hover{background:#8b5cf624;color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:11px 20px;border-radius:12px;background:linear-gradient(135deg,#a78bfa,#7c3aed);color:#fff;font-weight:700;font-size:14px;border:1px solid transparent;box-shadow:0 8px 28px #7c3aed40;transition:transform .2s,box-shadow .2s;cursor:pointer}
+a.btn:hover{transform:translateY(-2px);box-shadow:0 12px 34px #7c3aed66}
+.btn.ghost{background:#ffffff08;border-color:#c4b5fd40;box-shadow:none}
+.menu{display:none;min-width:44px;min-height:44px;align-items:center;justify-content:center;background:#ffffff0d;color:#fff;border:1px solid var(--line);border-radius:12px;cursor:pointer}
+.menu .i{width:22px;height:22px}
+.hero{padding:90px 0 70px}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.eyebrow,.kicker{color:var(--p3);font-size:12px;font-weight:800;letter-spacing:.16em}
+.eyebrow{display:inline-block;border:1px solid #a78bfa55;background:#8b5cf61a;border-radius:99px;padding:7px 14px}
+.hero h1{font-size:clamp(42px,6.4vw,76px);line-height:1.03;letter-spacing:-.045em;margin:22px 0}
+.hero h1 span{background:linear-gradient(120deg,#c4b5fd,#8b5cf6 60%,#d946ef);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{font-size:18px;color:var(--muted);max-width:560px;margin:0 0 28px}
+.actions{display:flex;gap:12px;flex-wrap:wrap}
+.stats{display:flex;gap:34px;margin-top:40px;flex-wrap:wrap}
+.stats strong{display:block;font-size:24px;color:#fff}.stats small{color:var(--muted);font-size:13px}
+.preview{padding:24px;border:1px solid #a78bfa40;border-radius:26px;background:linear-gradient(150deg,#241640,#120b21);box-shadow:0 30px 80px #4c1d9566,inset 0 1px 0 #ffffff12}
+.preview-head{display:flex;justify-content:space-between;gap:10px;font-weight:800;font-size:13px;letter-spacing:.04em}
+.online{color:#7ee7b0;font-size:11px}
+.cube{height:200px;display:grid;place-items:center;margin:20px 0;border-radius:18px;background:radial-gradient(circle,#8b5cf655,transparent 62%),#150e24;color:var(--p2)}
+.cube .i{width:96px;height:96px;filter:drop-shadow(0 0 22px #8b5cf6)}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tile{padding:14px;background:#ffffff0a;border:1px solid var(--line);border-radius:14px}
+.tile small{display:block;color:var(--muted);font-size:11px;letter-spacing:.08em}.tile b{font-size:15px}
+section{padding:76px 0}
+.heading{text-align:center;max-width:660px;margin:0 auto 42px}
+.heading h2{font-size:clamp(30px,4.2vw,46px);line-height:1.12;letter-spacing:-.04em;margin:10px 0}
+.heading p{color:var(--muted);margin:0}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.plans{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.feature,.plan,.faq article{padding:24px;border:1px solid var(--line);border-radius:20px;background:linear-gradient(150deg,var(--card2),var(--card))}
+.feature{transition:border-color .25s,transform .25s}.feature:hover{border-color:#a78bfa66;transform:translateY(-3px)}
+.ico{width:48px;height:48px;display:grid;place-items:center;border-radius:14px;background:#8b5cf62b;color:var(--p3);margin-bottom:16px}.ico .i{width:24px;height:24px}
+.feature h3,.plan h3{margin:0 0 6px;font-size:19px}.feature p{margin:0;color:var(--muted);font-size:15px}
+.plan{position:relative;display:flex;flex-direction:column;padding:26px 22px;cursor:pointer;transition:transform .28s,border-color .28s,box-shadow .28s}
+.plan{transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg))}.feature{transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg))}.plan:hover,.plan:focus-within{transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) translateY(-6px);border-color:#a78bfacc;box-shadow:0 18px 48px #7c3aed40}
+.plan.selected{border-color:var(--p2);box-shadow:0 0 0 1px var(--p2),0 16px 48px #7c3aed4d}
+.plan.popular{border-color:#a78bfa99;background:linear-gradient(150deg,#2e1a55,#170f2b);box-shadow:0 14px 44px #7c3aed38}
+.tag{position:absolute;right:14px;top:14px;color:#1b0b3a;background:var(--p3);padding:4px 10px;border-radius:99px;font-size:10px;font-weight:900;letter-spacing:.06em}
+.desc{color:var(--muted);font-size:14px;margin:0 0 16px}
+.price{font-size:32px;font-weight:900;letter-spacing:-.03em}.price small{font-size:13px;color:var(--muted);font-weight:500}
+.plan ul{padding:14px 0 0;margin:16px 0 22px;list-style:none;border-top:1px solid var(--line);flex:1}
+.plan li{padding:7px 0 7px 26px;font-size:14px;color:#e4dcf7;position:relative}
+.plan li:before{content:"";position:absolute;left:2px;top:13px;width:11px;height:6px;border-left:2px solid #86efac;border-bottom:2px solid #86efac;transform:rotate(-45deg)}
+.plan .btn{width:100%;text-align:center;cursor:default}
+.note{text-align:center;color:var(--muted);font-size:13px;margin-top:24px}
+.plan-category-switch{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:720px;margin:0 auto 32px;padding:8px;border:1px solid var(--line);border-radius:22px;background:#150e24cc}
+.plan-category-tab{min-height:104px;padding:16px 12px;border:1px solid var(--line);border-radius:16px;background:#ffffff06;color:#fff;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-family:inherit;transition:border-color .25s,background .25s,transform .25s}
+.plan-category-tab:hover{border-color:#a78bfa80;transform:translateY(-2px)}
+.plan-category-tab.active{border-color:var(--p2);background:linear-gradient(135deg,#8b5cf63d,#8b5cf610);box-shadow:0 10px 34px #7c3aed38}
+.category-icon .i{width:24px;height:24px;color:var(--p3)}
+.category-name{font-size:clamp(16px,2.4vw,22px);font-weight:900;letter-spacing:.08em}
+.category-caption{font-size:11px;letter-spacing:.18em;font-weight:700;color:var(--muted)}
+.category-panel{animation:rev .35s ease both}.category-panel[hidden]{display:none}
+@keyframes rev{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.empty{text-align:center;color:var(--muted);padding:40px 0}
+.cta{padding-top:0}
+.cta-box{text-align:center;padding:56px 26px;border:1px solid #a78bfa55;border-radius:28px;background:radial-gradient(ellipse at top,#8b5cf64d,transparent 68%),#150e24}
+.cta-box h2{font-size:clamp(28px,4vw,44px);margin:10px 0;letter-spacing:-.03em}.cta-box p{color:var(--muted);max-width:540px;margin:0 auto 24px}
+.faq{max-width:800px;margin:auto;display:grid;gap:12px}.faq h3{margin:0 0 6px;font-size:17px}.faq p{margin:0;color:var(--muted);font-size:15px}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:13px}
+.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}.foot strong{color:#fff;letter-spacing:.1em}
+.footlinks{display:flex;gap:6px}.footlinks a{display:inline-flex;align-items:center;min-height:44px;padding:0 10px}.footlinks a:hover{color:#fff}
+#pikaMobileBackdrop{position:fixed;inset:0;z-index:1000;background:#000000b3;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .22s,visibility .22s}
 #pikaMobileBackdrop.open{opacity:1;visibility:visible;pointer-events:auto}
-#pikaMobileDrawer{position:absolute;top:0;right:0;width:min(86vw,360px);height:100%;height:100dvh;overflow-y:auto;overscroll-behavior:contain;padding:20px 20px 34px;background:linear-gradient(155deg,#1b121b,#100f17 58%,#1b1019);border-left:1px solid #9b4dff66;box-shadow:-18px 0 48px #000b;transform:translateX(102%);transition:transform .25s ease}
-#pikaMobileBackdrop.open #pikaMobileDrawer{transform:translateX(0)}
-.pika-drawer-head{display:flex;align-items:center;justify-content:space-between;padding:4px 0 18px;border-bottom:1px solid #ffffff20}
-.pika-drawer-brand{font-size:19px;font-weight:950;letter-spacing:.07em}.pika-drawer-brand b{color:var(--red)}
-.pika-drawer-close{width:40px;height:40px;border:1px solid #ffffff30;border-radius:10px;background:#ffffff0a;color:white;font-size:25px;cursor:pointer}
-.pika-drawer-label{margin:20px 0 8px;color:#d8b4fe;font-size:11px;font-weight:900;letter-spacing:.16em}
-.pika-drawer-link,.pika-drawer-toggle{display:flex;width:100%;min-height:48px;align-items:center;justify-content:space-between;padding:11px 12px;border:0;border-radius:10px;background:transparent;color:#f8f8fc;text-align:left;font:700 15px/1.4 Inter,system-ui,Arial,sans-serif;cursor:pointer}
-.pika-drawer-link:hover,.pika-drawer-toggle:hover{background:#9b4dff1c}
+#pikaMobileDrawer{position:absolute;top:0;right:0;width:min(86vw,360px);height:100dvh;overflow-y:auto;overscroll-behavior:contain;padding:20px 20px 34px;background:linear-gradient(155deg,#1e1236,#0f0a1c);border-left:1px solid #a78bfa55;box-shadow:-18px 0 48px #000b;transform:translateX(102%);transition:transform .25s}
+#pikaMobileBackdrop.open #pikaMobileDrawer{transform:none}
+.pika-drawer-head{display:flex;align-items:center;justify-content:space-between;padding:4px 0 18px;border-bottom:1px solid var(--line)}
+.pika-drawer-brand{font-size:19px;font-weight:900;letter-spacing:.07em}.pika-drawer-brand b{color:var(--p2)}
+.pika-drawer-close{width:44px;height:44px;border:1px solid var(--line);border-radius:12px;background:#ffffff0d;color:#fff;font-size:26px;cursor:pointer}
+.pika-drawer-label{margin:20px 0 8px;color:var(--p3);font-size:11px;font-weight:800;letter-spacing:.16em}
+.pika-drawer-link,.pika-drawer-toggle{display:flex;width:100%;min-height:48px;align-items:center;justify-content:space-between;padding:11px 12px;border:0;border-radius:12px;background:transparent;color:#f6f2ff;text-align:left;font:700 15px/1.4 Inter,system-ui,Arial,sans-serif;cursor:pointer}
+.pika-drawer-link:hover,.pika-drawer-toggle:hover{background:#8b5cf624}
 .pika-drawer-sub{display:none;padding:2px 0 8px 17px}.pika-drawer-sub.open{display:block}
-.pika-drawer-sub a{display:block;padding:11px 12px;color:#d4cdd6;font-size:14px}.pika-drawer-sub a:before{content:"";display:inline-block;width:6px;height:6px;margin:0 12px 2px 0;border-radius:50%;background:var(--red)}
-.pika-drawer-separator{height:1px;background:#ffffff20;margin:16px 0}body.pika-drawer-open{overflow:hidden}
-@media(prefers-reduced-motion:reduce){#pikaMobileBackdrop,#pikaMobileDrawer{transition:none}}
+.pika-drawer-sub a{display:block;padding:12px;color:#d9d0ee;font-size:14px}
+.pika-drawer-sub a:before{content:"";display:inline-block;width:6px;height:6px;margin:0 12px 2px 0;border-radius:50%;background:var(--p2)}
+.pika-drawer-separator{height:1px;background:var(--line);margin:16px 0}body.pika-drawer-open{overflow:hidden}
+@media(max-width:860px){.plans{grid-template-columns:repeat(2,1fr)}.hero-grid{grid-template-columns:1fr}.preview{max-width:540px;width:100%;margin:auto}.features{grid-template-columns:1fr 1fr}.hero{padding:64px 0 50px}}
+@media(max-width:700px){.links,nav>.btn{display:none}.menu{display:inline-flex}}
+@media(max-width:580px){section{padding:56px 0}.features,.plans{grid-template-columns:1fr}.hero p{font-size:16px}.stats{gap:22px}.plan-category-switch{gap:8px;padding:6px}.plan-category-tab{min-height:96px;padding:12px 6px}.category-caption{font-size:9px;letter-spacing:.1em}.foot{justify-content:center;text-align:center}.footlinks{width:100%;justify-content:center}}
 
-/* PIKA CINEMATIC VIDEO BACKGROUND */
-#pikaVideoBackground{position:fixed;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;pointer-events:none;opacity:1}
-#pikaVideoOverlay{position:fixed;inset:0;z-index:0;pointer-events:none;background:rgba(9,7,17,.20)}
-header,main,footer{position:relative;z-index:2}
-body::before,body::after{z-index:1}
-@media(max-width:700px){#pikaVideoBackground{opacity:1}#pikaVideoOverlay{background:rgba(9,7,17,.24)}}
-@media(prefers-reduced-motion:reduce){#pikaVideoBackground{display:none}}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+@keyframes shine{to{background-position:200% center}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes ping{0%{box-shadow:0 0 0 0 #7ee7b080}100%{box-shadow:0 0 0 10px #7ee7b000}}
+.preview{animation:floaty 6s ease-in-out infinite}
+.hero h1 span{background-size:200% auto;animation:shine 5s linear infinite}
+.cube .i{animation:floaty 4s ease-in-out infinite}
+.online{display:inline-flex;align-items:center;gap:6px}
+.btn:not(.ghost):not([aria-disabled]){background-size:200% auto;background-image:linear-gradient(110deg,#a78bfa,#7c3aed,#d946ef,#7c3aed,#a78bfa);animation:shine 6s linear infinite}
+.rv{opacity:0;translate:0 28px;transition:opacity .7s ease,translate .7s ease}
+.rv.in{opacity:1;translate:none}
+.plan.rv,.feature.rv{transition:opacity .7s ease,translate .7s ease,transform .28s ease,border-color .28s,box-shadow .28s}
+.plan.popular{animation:ping 2.4s ease-out infinite}
 
-/* PIKA VIDEO SCROLL BACKGROUND FIX */
-html{min-height:100%;background:#090711!important}
-body{min-height:100vh;background-color:#090711!important;isolation:isolate}
-#pikaVideoBackground{position:fixed!important;top:0;left:0;width:100vw;height:100vh;min-width:100%;min-height:100%;object-fit:cover;transform:translateZ(0);backface-visibility:hidden}
-#pikaVideoOverlay{position:fixed!important;top:0;left:0;width:100vw;height:100vh;min-height:100%;transform:translateZ(0)}
-main,section,footer{background-color:transparent}
+.ln{display:inline-block;font-style:normal;animation:lnIn .9s cubic-bezier(.2,.8,.2,1) both;animation-delay:var(--d,0s)}
+@keyframes lnIn{from{opacity:0;transform:translateY(46px) skewY(5deg)}}
+.mq{overflow:hidden;border-block:1px solid var(--line);background:#8b5cf612;padding:14px 0;white-space:nowrap;position:relative;z-index:1}
+.mq div{display:inline-flex;gap:44px;padding-left:44px;animation:mq 30s linear infinite}
+.mq span{font-weight:800;letter-spacing:.16em;font-size:13px;color:var(--p3)}.mq span:after{content:"◆";margin-left:44px;color:#8b5cf6}
+@keyframes mq{to{transform:translateX(-50%)}}
+#sp{position:fixed;top:0;left:0;right:0;height:3px;z-index:60;background:linear-gradient(90deg,#a78bfa,#d946ef);transform-origin:0 50%;transform:scaleX(0)}
+#cg{position:fixed;left:0;top:0;width:420px;height:420px;margin:-210px 0 0 -210px;z-index:0;pointer-events:none;background:radial-gradient(circle,#a78bfa38,transparent 65%);opacity:0;transition:opacity .4s;will-change:transform}
+.btn{position:relative;overflow:hidden}a.btn:after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,#ffffff55,transparent);transform:skewX(-20deg);transition:left .6s}a.btn:hover:after{left:130%}
+@media(prefers-reduced-motion:reduce){.preview,.cube .i,.hero h1 span,.btn,.plan.popular{animation-duration:12s!important}.rv{opacity:1;translate:none;transition:none}.tilt{--rx:0deg!important;--ry:0deg!important}}
 
-/* PIKA CARD MOTION: consistent hover/tap transitions across content cards */
-.hero-grid{grid-template-columns:1fr}
-.hero-grid>div:first-child{max-width:760px}
-.feature,.plan,.faq article,.cta-box{
-  transition:transform .28s ease,border-color .28s ease,box-shadow .28s ease,background .28s ease;
-  will-change:transform;
-}
-.feature:hover,.feature:focus-within,.faq article:hover,.faq article:focus-within{
-  transform:translateY(-6px);
-  border-color:#9b4dff88;
-  box-shadow:0 16px 42px #9b4dff20,0 8px 25px #0006;
-}
-.plan{transition:transform .28s ease,border-color .28s ease,box-shadow .28s ease,background .28s ease}
-.plan:hover,.plan:focus-within{
-  transform:translateY(-8px) scale(1.012);
-  border-color:#b14cffb8;
-  box-shadow:0 18px 48px #9b4dff2b,0 0 0 1px #9b4dff22;
-}
-.cta-box:hover{
-  transform:translateY(-4px);
-  border-color:#b14cff99;
-  box-shadow:0 18px 45px #9b4dff20;
-}
-.feature:active,.plan:active,.faq article:active,.cta-box:active{transform:translateY(-1px) scale(.99)}
-@media(prefers-reduced-motion:reduce){
-  .feature,.plan,.faq article,.cta-box{transition:none;will-change:auto}
-  .feature:hover,.feature:focus-within,.plan:hover,.plan:focus-within,.faq article:hover,.faq article:focus-within,.cta-box:hover,.feature:active,.plan:active,.faq article:active,.cta-box:active{transform:none}
-}
-
-/* PIKA CARD TRANSITIONS: consistent hover, focus and tap motion */
-.feature,.plan,.faq article,.tile,.cta-box{
- transition:transform .32s cubic-bezier(.2,.75,.25,1),border-color .32s ease,box-shadow .32s ease,background-color .32s ease;
-}
-.feature:hover,.feature:focus-within,.faq article:hover,.tile:hover{
- transform:translateY(-6px);border-color:#b14cff88;
- box-shadow:0 16px 38px #9b4dff22,0 0 0 1px #9b4dff12;
-}
-.plan:hover,.plan:focus-within{transform:translateY(-8px) scale(1.015)}
-.cta-box:hover{transform:translateY(-4px);border-color:#b14cff99;box-shadow:0 18px 48px #9b4dff24}
-@media(hover:none){
- .feature:active,.faq article:active,.tile:active,.cta-box:active{transform:scale(.985);border-color:#b14cff88}
-}
-@media(prefers-reduced-motion:reduce){
- .feature,.plan,.faq article,.tile,.cta-box{transition:none}
- .feature:hover,.feature:focus-within,.plan:hover,.plan:focus-within,.faq article:hover,.tile:hover,.cta-box:hover{transform:none}
-}
-
-/* PIKA PREMIUM CARD TYPOGRAPHY */
-.feature h3,.plan h3,.faq h3{font-family:'Orbitron','Rajdhani',system-ui,sans-serif;font-weight:800;letter-spacing:.035em;line-height:1.35;text-transform:uppercase;text-shadow:0 0 16px #a855f744}
-.plan h3{font-size:clamp(15px,1.7vw,19px);color:#f4eaff;letter-spacing:.055em;margin:0 0 9px}
-.feature h3{font-family:'Rajdhani','Orbitron',system-ui,sans-serif;font-size:21px;font-weight:700;letter-spacing:.025em;color:#f5eaff}
-.faq h3{font-family:'Rajdhani',system-ui,sans-serif;font-size:17px;font-weight:700;letter-spacing:.025em}
-.plan:hover h3,.feature:hover h3{color:#d8b4fe;text-shadow:0 0 9px #a855f799,0 0 22px #9333ea66}
-.plan .desc{font-family:'Rajdhani',system-ui,sans-serif;font-size:16px;letter-spacing:.015em}
-.category-name{font-family:'Orbitron',system-ui,sans-serif;text-shadow:0 0 16px #a855f755}
-@media(prefers-reduced-motion:reduce){.plan h3,.feature h3{ text-shadow:none }}
 </style></head>
 <body>
-<video id="pikaVideoBackground" autoplay muted loop playsinline preload="metadata" aria-hidden="true"><source src="/assets/pika-bg.mp4" type="video/mp4"></video><div id="pikaVideoOverlay" aria-hidden="true"></div>
-<header><div class="wrap"><nav><a class="brand" href="#home">✦ PIKA <b>HOSTING</b></a><div class="links" id="links"><a href="#home">Home</a><a href="#features">Features</a><a href="#plans">Plans</a><a href="#faq">FAQ</a><a href="https://discord.gg/QK37PQg6JM" target="_blank" rel="noopener">Discord ↗</a><a href="/login.html">Login</a><a class="btn" href="/register.html">Register</a></div><a class="btn" href="https://discord.gg/QK37PQg6JM" target="_blank" rel="noopener">Join Discord ↗</a><button class="menu" id="menu" aria-label="Open menu">☰</button></nav></div></header><div id="pikaMobileBackdrop" aria-hidden="true"><aside id="pikaMobileDrawer" aria-label="Mobile navigation"><div class="pika-drawer-head"><a class="pika-drawer-brand" href="#home">✦ PIKA <b>HOSTING</b></a><button class="pika-drawer-close" id="pikaDrawerClose" aria-label="Close menu">×</button></div><div class="pika-drawer-label">NAVIGATION</div><a class="pika-drawer-link" href="#home">Home</a><button class="pika-drawer-toggle" id="pikaStoreToggle" aria-expanded="false">Store <span id="pikaStoreArrow">⌄</span></button><div class="pika-drawer-sub" id="pikaStoreSub"><a href="#plans">Hosting Plans</a><a href="#features">Features</a></div><a class="pika-drawer-link" href="#features">Features</a><a class="pika-drawer-link" href="#plans">Plans</a><a class="pika-drawer-link" href="#faq">FAQ</a><div class="pika-drawer-separator"></div><div class="pika-drawer-label">COMMUNITY</div><a class="pika-drawer-link" href="https://discord.gg/QK37PQg6JM" target="_blank" rel="noopener">Discord ↗</a><div class="pika-drawer-label">ACCOUNT</div><a class="pika-drawer-link" href="/login.html">Login</a><a class="pika-drawer-link" href="/register.html">Register</a></aside></div>
-<main>
-<section class="hero" id="home"><div class="wrap hero-grid"><div><div class="eyebrow">● BUILT FOR YOUR NEXT ADVENTURE</div><h1>Your world.<br>Your rules.<br><span>Our power.</span></h1><p>Launch your Minecraft server with smooth performance, dependable infrastructure and support from people who love gaming as much as you do.</p><div class="actions"><a class="btn" href="#plans">Explore Plans →</a><a class="btn ghost" href="https://discord.gg/QK37PQg6JM" target="_blank" rel="noopener">Talk to our team</a></div><div class="stats"><div><strong>24/7</strong><small>Community support</small></div><div><strong>Easy</strong><small>Server management</small></div><div><strong>MC</strong><small>Minecraft focused</small></div></div></div></div></section>
-<section id="features"><div class="wrap"><div class="heading"><div class="kicker">WHY PIKA HOSTING</div><h2>Everything you need to play more</h2><p>Less time worrying about your server. More time building, exploring and playing with friends.</p></div><div class="features">
-<article class="feature"><div class="ico">⚡</div><h3>Performance focused</h3><p>Infrastructure designed to help your Minecraft world run smoothly.</p></article><article class="feature"><div class="ico">🛡️</div><h3>Reliable hosting</h3><p>A hosting experience built around stability and dependability.</p></article><article class="feature"><div class="ico">🎮</div><h3>Made for gamers</h3><p>Hosting shaped around the needs of Minecraft players.</p></article><article class="feature"><div class="ico">🚀</div><h3>Simple setup</h3><p>Get started without unnecessary complexity or confusing steps.</p></article><article class="feature"><div class="ico">💬</div><h3>Friendly support</h3><p>Reach our team and community through the PIKA Discord server.</p></article><article class="feature"><div class="ico">🌍</div><h3>Play together</h3><p>Create a place for your friends, community and next big adventure.</p></article>
-</div></div></section>
-<section id="plans"><div class="wrap"><div class="heading"><div class="kicker">HOSTING PLANS</div><h2>Find the right space for your world</h2><p>Choose a plan that fits your community and start your next Minecraft adventure.</p></div><div class="plan-category-switch" role="tablist" aria-label="Hosting plan categories"><button class="plan-category-tab" id="spark-tab" type="button" role="tab" aria-selected="false" aria-controls="spark-panel"><span class="category-icon">✦</span><span class="category-name">PIKA SPARK</span><span class="category-caption">BUDGET HOSTING</span></button><button class="plan-category-tab active" id="thunder-tab" type="button" role="tab" aria-selected="true" aria-controls="thunder-panel"><span class="category-icon">⚡</span><span class="category-name">PIKA THUNDER</span><span class="category-caption">HIGH PERFORMANCE</span></button></div><div id="spark-panel" class="category-panel" role="tabpanel" aria-labelledby="spark-tab" hidden></div><div id="thunder-panel" class="category-panel active" role="tabpanel" aria-labelledby="thunder-tab"><div class="plans">
-<article class="plan"><h3>🟢 BASIC CORE</h3><p class="desc">For a small server with friends</p><div class="price">₹149 <small>/ month</small></div><ul><li>2GB RAM allocation</li><li>5GB NVMe storage allocation</li><li>AMD EPYC 9V74 processor</li><li>DDoS network mitigation*</li><li>Minecraft server hosting</li><li>Community support</li></ul><span class="btn ghost" aria-disabled="true" title="Paymenter integration coming soon">Paymenter coming soon</span></article>
-<article class="plan"><h3>🚀 STARTER</h3><p class="desc">For a small world with friends</p><div class="price">₹319 <small>/ month</small></div><ul><li>4GB RAM allocation</li><li>10GB NVMe storage allocation</li><li>AMD EPYC 9V74 processor</li><li>DDoS network mitigation*</li><li>Minecraft server hosting</li><li>Community support</li></ul><span class="btn ghost" aria-disabled="true" title="Paymenter integration coming soon">Paymenter coming soon</span></article>
-<article class="plan popular"><span class="tag">POPULAR</span><h3>⚡ PRO</h3><p class="desc">For growing communities</p><div class="price">₹649 <small>/ month</small></div><ul><li>8GB RAM allocation</li><li>15GB NVMe storage allocation</li><li>AMD EPYC 9V74 processor</li><li>DDoS network mitigation*</li><li>Minecraft server hosting</li><li>Community support</li></ul><span class="btn" aria-disabled="true" title="Paymenter integration coming soon">Paymenter coming soon</span></article>
-<article class="plan"><h3>💎 ELITE</h3><p class="desc">For bigger adventures</p><div class="price">₹899 <small>/ month</small></div><ul><li>12GB RAM allocation</li><li>20GB NVMe storage allocation</li><li>AMD EPYC 9V74 processor</li><li>DDoS network mitigation*</li><li>Minecraft server hosting</li><li>Community support</li></ul><span class="btn ghost" aria-disabled="true" title="Paymenter integration coming soon">Paymenter coming soon</span></article>
-<article class="plan"><h3>🛡️ TITAN</h3><p class="desc">For established communities</p><div class="price">₹1,199 <small>/ month</small></div><ul><li>16GB RAM allocation</li><li>25GB NVMe storage allocation</li><li>AMD EPYC 9V74 processor</li><li>DDoS network mitigation*</li><li>Minecraft server hosting</li><li>Community support</li></ul><span class="btn ghost" aria-disabled="true" title="Paymenter integration coming soon">Paymenter coming soon</span></article>
-<article class="plan"><h3>👑 LEGEND</h3><p class="desc">For ambitious worlds</p><div class="price">₹1,699 <small>/ month</small></div><ul><li>24GB RAM allocation</li><li>30GB NVMe storage allocation</li><li>AMD EPYC 9V74 processor</li><li>DDoS network mitigation*</li><li>Minecraft server hosting</li><li>Community support</li></ul><span class="btn ghost" aria-disabled="true" title="Paymenter integration coming soon">Paymenter coming soon</span></article>
-<article class="plan"><h3>🔥 ULTIMATE</h3><p class="desc">For large communities</p><div class="price">₹2,299 <small>/ month</small></div><ul><li>32GB RAM allocation</li><li>35GB NVMe storage allocation</li><li>AMD EPYC 9V74 processor</li><li>DDoS network mitigation*</li><li>Minecraft server hosting</li><li>Community support</li></ul><span class="btn ghost" aria-disabled="true" title="Paymenter integration coming soon">Paymenter coming soon</span></article>
-<article class="plan"><h3>🌌 GODLIKE</h3><p class="desc">For demanding servers</p><div class="price">₹3,199 <small>/ month</small></div><ul><li>48GB RAM allocation</li><li>45GB NVMe storage allocation</li><li>AMD EPYC 9V74 processor</li><li>DDoS network mitigation*</li><li>Minecraft server hosting</li><li>Community support</li></ul><span class="btn ghost" aria-disabled="true" title="Paymenter integration coming soon">Paymenter coming soon</span></article>
-<article class="plan"><h3>♾️ INFINITY</h3><p class="desc">Maximum room for your world</p><div class="price">₹3,749 <small>/ month</small></div><ul><li>64GB RAM allocation</li><li>60GB NVMe storage allocation</li><li>AMD EPYC 9V74 processor</li><li>DDoS network mitigation*</li><li>Minecraft server hosting</li><li>Community support</li></ul><span class="btn ghost" aria-disabled="true" title="Paymenter integration coming soon">Paymenter coming soon</span></article>
-</div></div><p class="note">*DDoS mitigation is subject to upstream provider coverage and limits. RAM and storage are allocated per plan.</p></div></section>
-<section class="cta"><div class="wrap"><div class="cta-box"><div class="kicker">READY WHEN YOU ARE</div><h2>Let's build your next world.</h2><p>Have a question or need help picking a plan? Join the PIKA Hosting community and talk to us.</p><a class="btn" href="https://discord.gg/QK37PQg6JM" target="_blank" rel="noopener">Join PIKA Discord ↗</a></div></div></section>
-<section id="faq"><div class="wrap"><div class="heading"><div class="kicker">QUICK ANSWERS</div><h2>Frequently asked questions</h2></div><div class="faq"><article><h3>What can I host with PIKA?</h3><p>PIKA Hosting focuses on Minecraft server hosting. Contact us to confirm currently available editions and configurations.</p></article><article><h3>What is included in each plan?</h3><p>Each plan lists its RAM, storage allocation, AMD EPYC 9V74 processor and DDoS mitigation details above. DDoS coverage is subject to upstream provider limits.</p></article><article><h3>Can you help me choose a plan?</h3><p>Yes. Tell us how many players you expect and what kind of server you want, and our team can help you find a suitable option.</p></article></div></div></section>
+<div id="sp"></div><div id="cg"></div><canvas id="bg" aria-hidden="true"></canvas><div id="bgo" aria-hidden="true"></div>
+<header><div class="wrap"><nav>
+<a class="brand" href="#home"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l2.4 6.6L21 11l-6.6 2.4L12 20l-2.4-6.6L3 11l6.6-2.4z"/></svg> <span>PIKA <b>HOSTING</b></span></a>
+<div class="links" id="links"><a href="#home">Home</a><a href="#features">Features</a><a href="#plans">Plans</a><a href="#faq">FAQ</a><a href="https://discord.gg/QDapUdtVH" target="_blank" rel="noopener">Discord ↗</a><a href="/login.html">Login</a><a class="btn" href="/register.html">Register</a></div>
+<a class="btn" href="https://discord.gg/QDapUdtVH" target="_blank" rel="noopener">Join Discord ↗</a>
+<button class="menu" id="menu" aria-label="Open menu"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</nav></div></header>
 
-</main><footer><div class="wrap foot"><div><strong>PIKA HOSTING</strong><br>© <span id="year"></span> PIKA Hosting. All rights reserved.</div><div class="footlinks"><a href="#home">Home</a><a href="#plans">Plans</a><a href="https://discord.gg/QK37PQg6JM" target="_blank" rel="noopener">Discord</a></div></div></footer>
-<script>const menu=document.getElementById('menu');
-const drawerBackdrop=document.getElementById('pikaMobileBackdrop');
-const drawerClose=document.getElementById('pikaDrawerClose');
-const storeToggle=document.getElementById('pikaStoreToggle');
-const storeSub=document.getElementById('pikaStoreSub');
-function closeMobileMenu(){
-  if(!drawerBackdrop||!menu)return;
-  drawerBackdrop.classList.remove('open');
-  drawerBackdrop.setAttribute('aria-hidden','true');
-  document.body.classList.remove('pika-drawer-open');
-  menu.setAttribute('aria-expanded','false');
-}
-function openMobileMenu(){
-  if(!drawerBackdrop||!menu)return;
-  drawerBackdrop.classList.add('open');
-  drawerBackdrop.setAttribute('aria-hidden','false');
-  document.body.classList.add('pika-drawer-open');
-  menu.setAttribute('aria-expanded','true');
-}
-if(menu&&drawerBackdrop){
-  menu.setAttribute('aria-expanded','false');
-  menu.addEventListener('click',event=>{
-    event.preventDefault();
-    event.stopPropagation();
-    openMobileMenu();
-  });
-  if(drawerClose)drawerClose.addEventListener('click',closeMobileMenu);
-  drawerBackdrop.addEventListener('click',event=>{
-    if(event.target===drawerBackdrop)closeMobileMenu();
-  });
-  if(storeToggle&&storeSub){
-    storeToggle.addEventListener('click',()=>{
-      const opened=storeSub.classList.toggle('open');
-      storeToggle.setAttribute('aria-expanded',String(opened));
-      const arrow=document.getElementById('pikaStoreArrow');
-      if(arrow)arrow.textContent=opened?'⌃':'⌄';
-    });
-  }
-  drawerBackdrop.querySelectorAll('a').forEach(link=>{
-    link.addEventListener('click',closeMobileMenu);
-  });
-  document.addEventListener('keydown',event=>{
-    if(event.key==='Escape')closeMobileMenu();
-  });
-  window.addEventListener('resize',()=>{
-    if(window.innerWidth>580)closeMobileMenu();
-  });
-}document.getElementById('year').textContent=new Date().getFullYear();document.querySelectorAll('.plan').forEach(plan=>plan.addEventListener('click',event=>{if(event.target.closest('a'))return;plan.classList.toggle('selected')}));const categoryTabs=[{tab:document.getElementById('spark-tab'),panel:document.getElementById('spark-panel')},{tab:document.getElementById('thunder-tab'),panel:document.getElementById('thunder-panel')}];categoryTabs.forEach(({tab,panel})=>tab.addEventListener('click',()=>{categoryTabs.forEach(item=>{const active=item.tab===tab;item.tab.classList.toggle('active',active);item.tab.setAttribute('aria-selected',String(active));item.panel.hidden=!active;item.panel.classList.toggle('active',active);});}));</script>
-<script src="/assets/pika-thunderbolt.js" defer></script>
+<div id="pikaMobileBackdrop" aria-hidden="true"><aside id="pikaMobileDrawer" aria-label="Mobile navigation">
+<div class="pika-drawer-head"><a class="pika-drawer-brand" href="#home">PIKA <b>HOSTING</b></a><button class="pika-drawer-close" id="pikaDrawerClose" aria-label="Close menu">×</button></div>
+<div class="pika-drawer-label">NAVIGATION</div>
+<a class="pika-drawer-link" href="#home">Home</a>
+<button class="pika-drawer-toggle" id="pikaStoreToggle" aria-expanded="false">Store <span id="pikaStoreArrow">⌄</span></button>
+<div class="pika-drawer-sub" id="pikaStoreSub"><a href="#plans">Hosting Plans</a><a href="#features">Features</a></div>
+<a class="pika-drawer-link" href="#features">Features</a><a class="pika-drawer-link" href="#plans">Plans</a><a class="pika-drawer-link" href="#faq">FAQ</a>
+<div class="pika-drawer-separator"></div><div class="pika-drawer-label">COMMUNITY</div>
+<a class="pika-drawer-link" href="https://discord.gg/QDapUdtVH" target="_blank" rel="noopener">Discord ↗</a>
+<div class="pika-drawer-label">ACCOUNT</div>
+<a class="pika-drawer-link" href="/login.html">Login</a><a class="pika-drawer-link" href="/register.html">Register</a>
+</aside></div>
+
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid"><div>
+<div class="eyebrow">● BUILT FOR YOUR NEXT ADVENTURE</div>
+<h1><i class="ln">Your world.</i><br><i class="ln" style="--d:.14s">Your rules.</i><br><i class="ln" style="--d:.28s"><span>Our power.</span></i></h1>
+<p>Launch your Minecraft server with smooth performance, dependable infrastructure and support from people who love gaming as much as you do.</p>
+<div class="actions"><a class="btn" href="#plans">Explore Plans →</a><a class="btn ghost" href="https://discord.gg/QDapUdtVH" target="_blank" rel="noopener">Talk to our team</a></div>
+<div class="stats"><div><strong>24/7</strong><small>Community support</small></div><div><strong>Easy</strong><small>Server management</small></div><div><strong>MC</strong><small>Minecraft focused</small></div></div>
+</div>
+<div class="preview"><div class="preview-head"><span>PIKA NETWORK</span><span class="online">● READY FOR ADVENTURE</span></div>
+<div class="cube"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 3 7v10l9 5 9-5V7z"/><path d="M3 7l9 5 9-5M12 12v10"/></svg></div>
+<div class="tiles"><div class="tile"><small>PERFORMANCE</small><b>High-speed</b></div><div class="tile"><small>SETUP</small><b>Simple &amp; easy</b></div><div class="tile"><small>GAME</small><b>Minecraft</b></div><div class="tile"><small>SUPPORT</small><b>Community</b></div></div></div>
+</div></section>
+
+<div class="mq" aria-hidden="true"><div><span>MINECRAFT SERVER HOSTING</span><span>NVME STORAGE</span><span>AMD EPYC 9V74</span><span>DDOS NETWORK MITIGATION*</span><span>24/7 COMMUNITY SUPPORT</span><span>SIMPLE SETUP</span><span>MINECRAFT SERVER HOSTING</span><span>NVME STORAGE</span><span>AMD EPYC 9V74</span><span>DDOS NETWORK MITIGATION*</span><span>24/7 COMMUNITY SUPPORT</span><span>SIMPLE SETUP</span></div></div>
+<section id="features"><div class="wrap"><div class="heading"><div class="kicker">WHY PIKA HOSTING</div><h2>Everything you need to play more</h2><p>Less time worrying about your server. More time building, exploring and playing with friends.</p></div>
+<div class="features"><article class="feature"><div class="ico"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></div><h3>Performance focused</h3><p>Infrastructure designed to help your Minecraft world run smoothly.</p></article><article class="feature"><div class="ico"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></div><h3>Reliable hosting</h3><p>A hosting experience built around stability and dependability.</p></article><article class="feature"><div class="ico"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="11" rx="4"/><path d="M7 10v5M4.5 12.5h5M16 11h.01M18.5 14h.01"/></svg></div><h3>Made for gamers</h3><p>Hosting shaped around the needs of Minecraft players.</p></article><article class="feature"><div class="ico"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 15c-1 1-2 4-2 6 2 0 5-1 6-2M14 4c3-1 6-1 7-1 0 1 0 4-1 7l-7 7-5-5z"/><circle cx="15" cy="9" r="1.5"/></svg></div><h3>Simple setup</h3><p>Get started without unnecessary complexity or confusing steps.</p></article><article class="feature"><div class="ico"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.5 7.2L3 21l1.8-6A8 8 0 1 1 21 12z"/></svg></div><h3>Friendly support</h3><p>Reach our team and community through the PIKA Discord server.</p></article><article class="feature"><div class="ico"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg></div><h3>Play together</h3><p>Create a place for your friends, community and next big adventure.</p></article></div></div></section>
+
+<section id="plans"><div class="wrap"><div class="heading"><div class="kicker">HOSTING PLANS</div><h2>Find the right space for your world</h2><p>Choose a plan that fits your community and start your next Minecraft adventure.</p></div>
+<div class="plan-category-switch" role="tablist" aria-label="Hosting plan categories">
+<button class="plan-category-tab" id="spark-tab" type="button" role="tab" aria-selected="false" aria-controls="spark-panel"><span class="category-icon"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l2.4 6.6L21 11l-6.6 2.4L12 20l-2.4-6.6L3 11l6.6-2.4z"/></svg></span><span class="category-name">PIKA SPARK</span><span class="category-caption">BUDGET HOSTING</span></button>
+<button class="plan-category-tab active" id="thunder-tab" type="button" role="tab" aria-selected="true" aria-controls="thunder-panel"><span class="category-icon"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span><span class="category-name">PIKA THUNDER</span><span class="category-caption">HIGH PERFORMANCE</span></button></div>
+<div id="spark-panel" class="category-panel" role="tabpanel" aria-labelledby="spark-tab" hidden><p class="empty">No plans listed in this category yet.</p></div>
+<div id="thunder-panel" class="category-panel active" role="tabpanel" aria-labelledby="thunder-tab"><div class="plans">
+<article class="plan"><h3>BASIC</h3><p class="desc">For a small server with friends</p><div class="price">₹149 <small>/ month</small></div><ul><li>2GB RAM allocation</li><li>5GB NVMe storage allocation</li><li>AMD EPYC 9V74 processor</li><li>DDoS network mitigation*</li><li>Minecraft server hosting</li><li>Community support</li></ul><span class="btn ghost" aria-disabled="true" title="Paymenter integration coming soon">Paymenter coming soon</span></article>
+<article class="plan"><h3>Starter</h3><p class="desc">For a small world with friends</p><div class="price">₹319 <small>/ month</small></div><ul><li>4GB RAM allocation</li><li>10GB NVMe storage allocation</li><li>AMD EPYC 9V74 processor</li><li>DDoS network mitigation*</li><li>Minecraft server hosting</li><li>Community support</li></ul><span class="btn ghost" aria-disabled="true" title="Paymenter integration coming soon">Paymenter coming soon</span></article>
+<article class="plan popular"><span class="tag">POPULAR</span><h3>Pro</h3><p class="desc">For growing communities</p><div class="price">₹649 <small>/ month</small></div><ul><li>8GB RAM allocation</li><li>15GB NVMe storage allocation</li><li>AMD EPYC 9V74 processor</li><li>DDoS network mitigation*</li><li>Minecraft server hosting</li><li>Community support</li></ul><span class="btn" aria-disabled="true" title="Paymenter integration coming soon">Paymenter coming soon</span></article>
+<article class="plan"><h3>Elite</h3><p class="desc">For bigger adventures</p><div class="price">₹899 <small>/ month</small></div><ul><li>12GB RAM allocation</li><li>20GB NVMe storage allocation</li><li>AMD EPYC 9V74 processor</li><li>DDoS network mitigation*</li><li>Minecraft server hosting</li><li>Community support</li></ul><span class="btn ghost" aria-disabled="true" title="Paymenter integration coming soon">Paymenter coming soon</span></article>
+<article class="plan"><h3>Titan</h3><p class="desc">For established communities</p><div class="price">₹1,199 <small>/ month</small></div><ul><li>16GB RAM allocation</li><li>25GB NVMe storage allocation</li><li>AMD EPYC 9V74 processor</li><li>DDoS network mitigation*</li><li>Minecraft server hosting</li><li>Community support</li></ul><span class="btn ghost" aria-disabled="true" title="Paymenter integration coming soon">Paymenter coming soon</span></article>
+<article class="plan"><h3>Legend</h3><p class="desc">For ambitious worlds</p><div class="price">₹1,699 <small>/ month</small></div><ul><li>24GB RAM allocation</li><li>30GB NVMe storage allocation</li><li>AMD EPYC 9V74 processor</li><li>DDoS network mitigation*</li><li>Minecraft server hosting</li><li>Community support</li></ul><span class="btn ghost" aria-disabled="true" title="Paymenter integration coming soon">Paymenter coming soon</span></article>
+<article class="plan"><h3>Ultimate</h3><p class="desc">For large communities</p><div class="price">₹2,299 <small>/ month</small></div><ul><li>32GB RAM allocation</li><li>35GB NVMe storage allocation</li><li>AMD EPYC 9V74 processor</li><li>DDoS network mitigation*</li><li>Minecraft server hosting</li><li>Community support</li></ul><span class="btn ghost" aria-disabled="true" title="Paymenter integration coming soon">Paymenter coming soon</span></article>
+<article class="plan"><h3>Godlike</h3><p class="desc">For demanding servers</p><div class="price">₹3,199 <small>/ month</small></div><ul><li>48GB RAM allocation</li><li>45GB NVMe storage allocation</li><li>AMD EPYC 9V74 processor</li><li>DDoS network mitigation*</li><li>Minecraft server hosting</li><li>Community support</li></ul><span class="btn ghost" aria-disabled="true" title="Paymenter integration coming soon">Paymenter coming soon</span></article>
+<article class="plan"><h3>Infinity</h3><p class="desc">Maximum room for your world</p><div class="price">₹3,749 <small>/ month</small></div><ul><li>64GB RAM allocation</li><li>60GB NVMe storage allocation</li><li>AMD EPYC 9V74 processor</li><li>DDoS network mitigation*</li><li>Minecraft server hosting</li><li>Community support</li></ul><span class="btn ghost" aria-disabled="true" title="Paymenter integration coming soon">Paymenter coming soon</span></article>
+</div></div>
+<p class="note">*DDoS mitigation is subject to upstream provider coverage and limits. RAM and storage are allocated per plan.</p></div></section>
+
+<section class="cta"><div class="wrap"><div class="cta-box"><div class="kicker">READY WHEN YOU ARE</div><h2>Let's build your next world.</h2><p>Have a question or need help picking a plan? Join the PIKA Hosting community and talk to us.</p><a class="btn" href="https://discord.gg/QDapUdtVH" target="_blank" rel="noopener">Join PIKA Discord ↗</a></div></div></section>
+
+<section id="faq"><div class="wrap"><div class="heading"><div class="kicker">QUICK ANSWERS</div><h2>Frequently asked questions</h2></div><div class="faq">
+<article><h3>What can I host with PIKA?</h3><p>PIKA Hosting focuses on Minecraft server hosting. Contact us to confirm currently available editions and configurations.</p></article>
+<article><h3>What is included in each plan?</h3><p>Each plan lists its RAM, storage allocation, AMD EPYC 9V74 processor and DDoS mitigation details above. DDoS coverage is subject to upstream provider limits.</p></article>
+<article><h3>Can you help me choose a plan?</h3><p>Yes. Tell us how many players you expect and what kind of server you want, and our team can help you find a suitable option.</p></article></div></div></section>
+</main>
+<footer><div class="wrap foot"><div><strong>PIKA HOSTING</strong><br>© <span id="year"></span> PIKA Hosting. All rights reserved.</div><div class="footlinks"><a href="#home">Home</a><a href="#plans">Plans</a><a href="https://discord.gg/QDapUdtVH" target="_blank" rel="noopener">Discord</a></div></div></footer>
+<script>const menu=document.getElementById('menu'),drawerBackdrop=document.getElementById('pikaMobileBackdrop'),drawerClose=document.getElementById('pikaDrawerClose'),storeToggle=document.getElementById('pikaStoreToggle'),storeSub=document.getElementById('pikaStoreSub');function closeMobileMenu(){drawerBackdrop.classList.remove('open');drawerBackdrop.setAttribute('aria-hidden','true');document.body.classList.remove('pika-drawer-open');menu.setAttribute('aria-expanded','false')}function openMobileMenu(){drawerBackdrop.classList.add('open');drawerBackdrop.setAttribute('aria-hidden','false');document.body.classList.add('pika-drawer-open');menu.setAttribute('aria-expanded','true')}menu.setAttribute('aria-expanded','false');menu.addEventListener('click',openMobileMenu);drawerClose.addEventListener('click',closeMobileMenu);drawerBackdrop.addEventListener('click',e=>{if(e.target===drawerBackdrop)closeMobileMenu()});storeToggle.addEventListener('click',()=>{const o=storeSub.classList.toggle('open');storeToggle.setAttribute('aria-expanded',String(o));document.getElementById('pikaStoreArrow').textContent=o?'⌃':'⌄'});drawerBackdrop.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeMobileMenu));document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMobileMenu()});window.addEventListener('resize',()=>{if(window.innerWidth>700)closeMobileMenu()});document.getElementById('year').textContent=new Date().getFullYear();document.querySelectorAll('.plan').forEach(p=>p.addEventListener('click',e=>{if(e.target.closest('a'))return;p.classList.toggle('selected')}));const categoryTabs=[{tab:document.getElementById('spark-tab'),panel:document.getElementById('spark-panel')},{tab:document.getElementById('thunder-tab'),panel:document.getElementById('thunder-panel')}];categoryTabs.forEach(({tab,panel})=>tab.addEventListener('click',()=>{categoryTabs.forEach(i=>{const a=i.tab===tab;i.tab.classList.toggle('active',a);i.tab.setAttribute('aria-selected',String(a));i.panel.hidden=!a;i.panel.classList.toggle('active',a)})}));</script>
+<script>(function(){const VIDEO_URL='';
+const c=document.getElementById('bg'),x=c.getContext('2d'),rm=matchMedia('(prefers-reduced-motion:reduce)').matches,SP=rm?.35:1;
+if(VIDEO_URL){const v=document.createElement('video');v.src=VIDEO_URL;v.muted=true;v.loop=true;v.autoplay=true;v.playsInline=true;v.setAttribute('playsinline','');v.style.cssText='position:fixed;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;pointer-events:none';document.body.insertBefore(v,c);c.style.display='none';v.play().catch(()=>{});return}
+const o=document.createElement('canvas'),ox=o.getContext('2d');let W,H,s,lw,lh,raf,last=performance.now(),T=3;
+const h=n=>{n=Math.imul(n^n>>>15,2246822519);n=Math.imul(n^n>>>13,3266489917);return((n^n>>>16)>>>0)/4294967296},md=(a,m)=>((a%m)+m)%m,rg=(a,al)=>'rgba('+(a[0]|0)+','+(a[1]|0)+','+(a[2]|0)+','+(al==null?1:al)+')',lp=(a,b,k)=>a.map((v,i)=>v+(b[i]-v)*k);
+function size(){W=innerWidth;H=innerHeight;c.width=W;c.height=H;s=W<700?5:6;lw=Math.ceil(W/s);lh=Math.ceil(H/s);o.width=lw;o.height=lh}
+const L=[{b:.64,a:7,v:3,g:[52,92,84],d:[70,52,72],t:[48,44,78]},{b:.72,a:9,v:7,g:[70,128,92],d:[105,75,70],t:[70,68,104]},{b:.82,a:10,v:14,g:[96,172,80],d:[128,88,60],t:[92,90,118]}];
+const NT=[20,10,55],NH=[120,60,190],DT=[92,66,205],DH=[240,160,230];
+function draw(){const hz=lh*.72,ph=T*.14,d=Math.max(0,Math.min(1,.5+Math.sin(ph)*.9)),tp=lp(NT,DT,d),hr=lp(NH,DH,d);
+for(let y=0;y<lh;y+=3){const k=Math.min(1,y/hz);ox.fillStyle=rg(lp(tp,hr,k));ox.fillRect(0,y,lw,3)}
+const sa=1-d;if(sa>.02)for(let i=0;i<55;i++){ox.fillStyle='rgba(255,255,255,'+sa*(.35+.65*Math.abs(Math.sin(T*.9+i*1.7)))+')';ox.fillRect(h(i*7+1)*lw|0,h(i*13+2)*lh*.42|0,1,1)}
+[[0,'sun'],[Math.PI,'moon']].forEach(([o2,k])=>{const a=ph+o2,sx=lw*(.5-.42*Math.cos(a))|0,sy=hz*.98-Math.sin(a)*hz*.82|0;if(Math.sin(a)<-.05)return;if(k=='sun'){ox.fillStyle='rgba(255,230,170,.18)';ox.fillRect(sx-9,sy-9,24,24);ox.fillStyle='rgba(255,230,170,.3)';ox.fillRect(sx-5,sy-5,16,16);ox.fillStyle='#ffe9a8';ox.fillRect(sx,sy,6,6)}else{ox.fillStyle='#ece6ff';ox.fillRect(sx,sy,9,9);ox.fillStyle='#bfb3e6';ox.fillRect(sx+2,sy+2,2,2);ox.fillRect(sx+5,sy+5,3,2)}});
+for(let i=0;i<7;i++){const w=14+h(i+40)*16|0,cx=md(h(i+3)*(lw+60)-T*(2+h(i+50)*2.5),lw+60)-30|0,cy=lh*.08+h(i+9)*lh*.3|0;ox.fillStyle='rgba(255,255,255,'+(.18+d*.2)+')';ox.fillRect(cx,cy,w,3);ox.fillRect(cx+3,cy-2,w-6,2);ox.fillRect(cx+6,cy+3,w-12,1)}
+for(let i=0;i<4;i++){const w=12+i*3,ix=md(h(i+120)*(lw+80)-T*(1.4+i*.5),lw+80)-40|0,iy=lh*(.16+.1*i)+Math.sin(T*.8+i*2)*3|0;ox.fillStyle=rg(L[2].g);ox.fillRect(ix,iy,w,1);ox.fillStyle=rg(L[2].d);ox.fillRect(ix+1,iy+1,w-2,2);ox.fillStyle=rg(L[2].t);ox.fillRect(ix+3,iy+3,w-6,2);ox.fillRect(ix+5,iy+5,w-10,1)}
+const lt=T%13,sd=Math.floor(T/13);if(lt<.55){const f=1-lt/.55;ox.fillStyle='rgba(225,205,255,'+.3*f+')';ox.fillRect(0,0,lw,lh);let bx=h(sd)*lw*.8+lw*.1|0;ox.fillStyle='rgba(255,255,255,'+f+')';for(let y=0;y<hz;y+=4){bx+=(h(sd*131+y)*7-3.5)|0;ox.fillRect(bx,y,2,4)}}
+L.forEach((l,li)=>{const off=Math.floor(T*l.v);for(let cx=0;cx<lw;cx++){const wx=cx+off,hh=Math.round(l.b*lh+Math.sin(wx*.045+li*3)*l.a*.6+Math.sin(wx*.017+li)*l.a*.8);
+ox.fillStyle=rg(l.g);ox.fillRect(cx,hh,1,1);ox.fillStyle=rg(l.d);ox.fillRect(cx,hh+1,1,3);ox.fillStyle=rg(l.t);ox.fillRect(cx,hh+4,1,lh-hh-4);
+if(h(wx*3+li*997)<.1){ox.globalAlpha=.55;ox.fillStyle='#000';ox.fillRect(cx,hh+5+(h(wx*11+li)*10|0),1,1);ox.globalAlpha=1}
+if(li>0&&h(wx*5+li*31)<.035){ox.fillStyle='#5a3c28';ox.fillRect(cx,hh-4,1,4);ox.fillStyle=rg([40+li*14,100+li*18,56]);ox.fillRect(cx-2,hh-7,5,3);ox.fillRect(cx-1,hh-9,3,2)}}});
+for(let i=0;i<26;i++){const px=md(h(i+70)*lw+Math.sin(T*.6+i)*4,lw)|0,py=md(h(i+90)*lh-T*(1+h(i+3)*2),lh)|0;ox.fillStyle='rgba(216,180,254,'+(.4+.6*Math.abs(Math.sin(T*2+i)))+')';ox.fillRect(px,py,1,1)}
+x.imageSmoothingEnabled=false;x.drawImage(o,0,0,lw*s,lh*s)}
+function frame(n){const dt=Math.min(.05,(n-last)/1000);last=n;T+=dt*SP;draw();raf=requestAnimationFrame(frame)}
+size();raf=requestAnimationFrame(frame);addEventListener('resize',size);
+document.addEventListener('visibilitychange',()=>{cancelAnimationFrame(raf);if(!document.hidden){last=performance.now();raf=requestAnimationFrame(frame)}})})();</script>
+<script>(function(){const els=document.querySelectorAll('.feature,.plan,.faq article,.cta-box,.heading,.tile');els.forEach((e,i)=>{e.classList.add('rv');e.style.transitionDelay=(i%3)*90+'ms'});if(!('IntersectionObserver' in window)){els.forEach(e=>e.classList.add('in'));return}const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const t=e.target;t.classList.add('in');io.unobserve(t);setTimeout(()=>{t.style.transitionDelay=''},1000)}}),{threshold:.12});els.forEach(e=>io.observe(e))})();</script>
+<script>(function(){const sp=document.getElementById('sp'),cg=document.getElementById('cg');let tk=0;addEventListener('scroll',()=>{if(tk)return;tk=1;requestAnimationFrame(()=>{const m=document.documentElement.scrollHeight-innerHeight;sp.style.transform='scaleX('+(m>0?scrollY/m:0)+')';tk=0})},{passive:true});
+if(matchMedia('(hover:hover)').matches){let mx=0,my=0,q=0;addEventListener('pointermove',e=>{mx=e.clientX;my=e.clientY;cg.style.opacity=1;if(!q){q=1;requestAnimationFrame(()=>{cg.style.transform='translate('+mx+'px,'+my+'px)';q=0})}});document.addEventListener('pointerleave',()=>cg.style.opacity=0);
+document.querySelectorAll('.plan,.feature').forEach(e=>{e.addEventListener('pointermove',v=>{const r=e.getBoundingClientRect(),px=(v.clientX-r.left)/r.width-.5,py=(v.clientY-r.top)/r.height-.5;e.style.setProperty('--ry',(px*9)+'deg');e.style.setProperty('--rx',(-py*9)+'deg')});e.addEventListener('pointerleave',()=>{e.style.setProperty('--rx','0deg');e.style.setProperty('--ry','0deg')})})}
+})();</script>
 </body></html>
